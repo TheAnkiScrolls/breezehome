@@ -24,9 +24,9 @@ body {
   top: 0px; right: 0px; /*fixes it in the top-right*/
   padding: 20px;
   color: beige;
-  background-color: brown;
+  background-color: black;
   border-color: white;
-  border-width; 1px;
+  border-width; 2px;
   font-weight: bold;
 }
 
