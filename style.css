@@ -8,9 +8,9 @@ body {
 
 /*make links beige and not underlined*/
 a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:visited { 
-  text-decoration: none;
+  /*text-decoration: none;*/
+  /*background-color: black;*/
   color: beige;
-  background-color: black;
 }
 
 .fixed-element {
