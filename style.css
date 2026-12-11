@@ -29,6 +29,10 @@ body {
   font-weight: bold;
 }
 
+.scroll-image {
+  right: 0px;
+}
+
 header {
   font-weight: bold;
 }
