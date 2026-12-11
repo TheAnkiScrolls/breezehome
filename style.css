@@ -6,8 +6,10 @@ body {
   font-size: 150%;
 }
 
-a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:visited { /*make links white*/
-  color: white;
+/*make links beige and not underlined*/
+a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:visited { 
+  color: beige;
+  text-decoration: none;
 }
 
 .fixed-element {
@@ -19,4 +21,8 @@ a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:
   border-color: white;
   border-width; 1px;
   font-weight: bold;
+}
+
+main {
+  color: brown;
 }
