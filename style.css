@@ -8,9 +8,11 @@ body {
 
 .fixed-element {
   position: fixed;
-  top: 0px; right: 5px; /*fixes it in the top-right*/
+  top: 0px; right: 0px; /*fixes it in the top-right*/
   padding: 20px;
   color: beige;
   background-color: black;
+  border-color: white;
+  border-width; 1px;
   font-weight: bold;
 }
