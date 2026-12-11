@@ -6,11 +6,11 @@ body {
   font-size: 150%;
 }
 
-/*make links beige and not underlined*/
+/*change the color of links and make them be not underlined*/
 a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:visited { 
   /*text-decoration: none;*/
   /*background-color: black;*/
-  color: beige;
+  color: white;
 }
 
 .fixed-element {
