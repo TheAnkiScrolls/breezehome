@@ -6,7 +6,7 @@ body {
   font-size: 150%;
 }
 
-a { /*make links white*/
+a, a:hover, a:active, a:visited { /*make links white*/
   color: white;
 }
 
