@@ -15,7 +15,7 @@ body {
 }
 
 .fixed-element a:hover {
-  color: brown;
+  color: black;
   background-color: beige;
 }
 
