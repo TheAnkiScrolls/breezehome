@@ -1,6 +1,6 @@
 /*this is a comment*/
 body {
-  font-family: mono;
+  /*font-family: mono;*/
   color: brown;
   background-color: beige;
   font-size: 150%;
@@ -30,8 +30,8 @@ body {
 }
 
 .scroll-image {
-  position: fixed;
-  right: 0px;
+  /*position: fixed;
+  right: 0px;*/
 }
 
 header {
