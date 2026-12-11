@@ -7,7 +7,7 @@ body {
 }
 
 /*change the color of links and make them be not underlined*/
-a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:visited { 
+.fixed-element a, a:hover, a:active, a:visited { 
   /*text-decoration: none;*/
   /*background-color: black;*/
   color: white;
