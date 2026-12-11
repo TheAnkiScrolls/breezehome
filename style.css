@@ -18,7 +18,7 @@ body {
   background-color: white;
 }
 
-.fixed-element {
+.fixed-element, header {
   position: fixed;
   top: 0px; right: 0px; /*fixes it in the top-right*/
   padding: 20px;
