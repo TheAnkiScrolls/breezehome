@@ -2,8 +2,8 @@
 body {
   /*font-family: mono;*/
   font-family: serif;
-  color: brown;
-  background-color: beige;
+  color: maroon;
+  background-color: floralwhite;
   font-size: 150%;
 }
 
@@ -37,6 +37,5 @@ body {
 
 header {
   color: black;
-  top: 10px;
   font-weight: bold;
 }
