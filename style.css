@@ -9,6 +9,7 @@ body {
 /*make links beige and not underlined*/
 a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:visited { 
   color: beige;
+  background-color: black;
   text-decoration: none;
 }
 
@@ -21,8 +22,4 @@ a.fixed-element, a.fixed-element:hover, a.fixed-element:active, a.fixed-element:
   border-color: white;
   border-width; 1px;
   font-weight: bold;
-}
-
-main {
-  color: brown;
 }
