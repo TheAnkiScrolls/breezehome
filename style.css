@@ -15,8 +15,8 @@ body {
 }
 
 .fixed-element a:hover {
-  color: black;
-  background-color: white;
+  color: brown;
+  background-color: beige;
 }
 
 .fixed-element {
@@ -24,7 +24,7 @@ body {
   top: 0px; right: 0px; /*fixes it in the top-right*/
   padding: 20px;
   color: beige;
-  background-color: black;
+  background-color: brown;
   border-color: white;
   border-width; 1px;
   font-weight: bold;
