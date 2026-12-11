@@ -19,7 +19,7 @@ body {
 }
 
 .fixed-element {
-  /*position: fixed;*/
+  position: fixed;
   top: 0px; right: 0px; /*fixes it in the top-right*/
   padding: 20px;
   color: beige;
@@ -30,6 +30,7 @@ body {
 }
 
 .scroll-image {
+  position: fixed;
   right: 0px;
 }
 
