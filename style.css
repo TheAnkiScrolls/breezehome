@@ -2,16 +2,24 @@
 body {
   /*font-family: mono;*/
   font-family: serif;
-  color: maroon;
+  color: black;
   background-color: floralwhite;
   font-size: 150%;
 }
 
-/*change the color of links and make them be not underlined*/
+header {
+  font-weight: bold;
+}
+
+h1 {
+  color: maroon;
+}
+
+/*modify the links at the top of the page*/
 .nav-links a/*, a:hover, a:active, a:visited*/ { 
   color: white;
   text-align: center;
-  text-decoration: none;
+  text-decoration: none; /*make them not be underlined*/
 }
 
 .nav-links a:hover {
@@ -33,9 +41,4 @@ body {
 .scroll-image {
   /*position: fixed;
   right: 0px;*/
-}
-
-header {
-  color: black;
-  font-weight: bold;
 }
