@@ -8,18 +8,18 @@ body {
 }
 
 /*change the color of links and make them be not underlined*/
-.fixed-element a/*, a:hover, a:active, a:visited*/ { 
+.nav-links a/*, a:hover, a:active, a:visited*/ { 
   color: white;
   text-align: center;
   text-decoration: none;
 }
 
-.fixed-element a:hover {
+.nav-links a:hover {
   color: black;
   background-color: beige;
 }
 
-.fixed-element {
+.nav-links {
   position: fixed;
   top: 0px; right: 0px; /*fixes it in the top-right*/
   padding: 20px;
