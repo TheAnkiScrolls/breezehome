@@ -1,7 +1,5 @@
-/*this is a comment*/
 body {
-  /*font-family: mono;*/
-  font-family: serif;
+  font-family: serif; /*font-family: mono;*/
   color: black;
   background-color: floralwhite;
   font-size: 150%;
@@ -11,7 +9,7 @@ header {
   font-weight: bold;
 }
 
-h1 {
+h2 {
   color: maroon;
 }
 
