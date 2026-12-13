@@ -45,9 +45,11 @@ header {
   color: beige;
   background-color: black;
   padding: 20px;
+  /*
   display: flex;
   justify-content: flex-end;
   flex-wrap: wrap;
+  */
   /*border-color: white;
   border-width: 5px;*/
   /*margin-bottom: 5px;
