@@ -43,7 +43,7 @@ header {
   /*position: fixed;
   top: 0px; right: 0px;*/ 
   color: beige;
-  background-color: black;
+  background-color: #222222; /*almost black*/
   padding: 20px;
   /*
   display: flex;
