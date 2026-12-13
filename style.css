@@ -30,8 +30,11 @@ h2 {
 }
 
 .nav-links {
+  /*
   position: fixed;
   top: 0px; right: 0px; /*fixes it in the top-right*/
+  */
+  float: right;
   font-weight: bold;
   color: beige;
   background-color: black;
