@@ -29,6 +29,8 @@ header {
   position: sticky;
   /*position: static;*/
   margin-left: auto;
+  width: fit-content;
+  z-index: 10;
   top: 0px; right: 0px; /*fixes it in the top-right*/
   color: beige;
   background-color: black;
