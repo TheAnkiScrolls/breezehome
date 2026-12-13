@@ -43,11 +43,11 @@ header {
   /*position: fixed;
   top: 0px; right: 0px;*/ 
   color: beige;
-  background-color: gray;
+  background-color: black;
   padding: 20px;
   display: flex;
-  flex-direction: column;
   justify-content: flex-end;
+  flex-wrap: wrap;
   /*border-color: white;
   border-width: 5px;*/
   /*margin-bottom: 5px;
