@@ -5,28 +5,20 @@ body {
   font-size: 150%;
 }
 
-header {
-  font-weight: bold;
-}
-
 h2 {
   color: maroon;
 }
 
+header {
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
 .site-name {
   /*float: left;*/
-}
-
-/*modify the links at the top of the page*/
-.nav-links a/*, a:hover, a:active, a:visited*/ { 
-  color: white;
-  text-align: center;
-  text-decoration: none; /*make them not be underlined*/
-}
-
-.nav-links a:hover {
-  color: black;
-  background-color: beige;
 }
 
 .nav-links {
@@ -42,6 +34,29 @@ h2 {
   /*margin-bottom: 5px;
   margin-left: 5px;
   margin-color: white;*/
+}
+
+/* On narrow screens, put the nav in normal page flow */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+  .nav-links {
+    position: static;
+    width: 100%;
+  }
+}
+
+/*modify the links at the top of the page*/
+.nav-links a/*, a:hover, a:active, a:visited*/ { 
+  color: white;
+  text-align: center;
+  text-decoration: none; /*make them not be underlined*/
+}
+
+.nav-links a:hover {
+  color: black;
+  background-color: beige;
 }
 
 .scroll-image {
