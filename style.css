@@ -15,6 +15,7 @@ header {
   justify-content: space-between;
   align-items: flex-start;
   gap: 1rem;
+  flex-direction: column;
 }
 
 .site-name {
@@ -23,7 +24,8 @@ header {
 
 .nav-links {
   /*float: right;*/
-  position: fixed;
+  /*position: fixed;*/
+  position: static;
   top: 0px; right: 0px; /*fixes it in the top-right*/
   font-weight: bold;
   color: beige;
@@ -36,7 +38,7 @@ header {
   margin-color: white;*/
 }
 
-/* On narrow screens, put the nav in normal page flow */
+/*
 @media (max-width: 600px) {
   header {
     flex-direction: column;
@@ -46,6 +48,7 @@ header {
     width: 100%;
   }
 }
+*/
 
 /*modify the links at the top of the page*/
 .nav-links a/*, a:hover, a:active, a:visited*/ { 
