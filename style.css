@@ -37,10 +37,11 @@ header {
   /*position: fixed;
   top: 0px; right: 0px;*/ 
   color: beige;
-  background-color: black;
+  background-color: brown;
   padding: 20px;
   position: relative;
-  top: 0px; right: 0px;
+  width: 100%;
+  top: 0px; left: 0px;
   /*border-color: white;
   border-width: 5px;*/
   /*margin-bottom: 5px;
