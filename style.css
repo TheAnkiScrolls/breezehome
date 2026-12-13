@@ -13,6 +13,10 @@ h2 {
   color: maroon;
 }
 
+.site-name {
+  float: left;
+}
+
 /*modify the links at the top of the page*/
 .nav-links a/*, a:hover, a:active, a:visited*/ { 
   color: white;
