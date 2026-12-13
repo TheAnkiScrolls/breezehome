@@ -3,7 +3,11 @@ body {
   color: black;
   background-color: floralwhite; /*background-color: #FAF9F7;*/
   font-size: 150%;
-  margin: 0;
+  margin: 0; /* remove the default 8px margin */
+}
+
+main {
+  margin: 8px; /* set the margin equal to the default margin of the body */
 }
 
 h2 {
@@ -22,6 +26,7 @@ header {
 }
 
 .site-name {
+  margin: 8px; /* set the margin equal to the default margin of the body */
   /*float: left;*/
 }
 
@@ -38,7 +43,7 @@ header {
   /*position: fixed;
   top: 0px; right: 0px;*/ 
   color: beige;
-  background-color: black;
+  background-color: gray;
   padding: 20px;
   /*border-color: white;
   border-width: 5px;*/
