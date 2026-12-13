@@ -28,6 +28,7 @@ header {
   /*float: right;*/
   position: sticky;
   /*position: static;*/
+  margin-left: auto;
   top: 0px; right: 0px; /*fixes it in the top-right*/
   color: beige;
   background-color: black;
