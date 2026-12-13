@@ -26,11 +26,11 @@ header {
 
 .nav-links {
   /*float: right;*/
-  position: sticky;
-  /*position: static;*/
+  /*position: sticky;
   margin-left: auto;
   width: fit-content;
-  z-index: 10;
+  z-index: 10; */
+  position: static;
   top: 0px; right: 0px; /*fixes it in the top-right*/
   color: beige;
   background-color: black;
