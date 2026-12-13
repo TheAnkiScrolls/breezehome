@@ -32,12 +32,14 @@ h2 {
 .nav-links {
   position: fixed;
   top: 0px; right: 0px; /*fixes it in the top-right*/
-  padding: 20px;
+  font-weight: bold;
   color: beige;
   background-color: black;
+  /*padding: 20px;
   border-color: white;
-  border-width: 5px;
-  font-weight: bold;
+  border-width: 5px;*/
+  margin: 5px;
+  margin-color: white;
 }
 
 .scroll-image {
