@@ -11,11 +11,13 @@ h2 {
 
 header {
   font-weight: bold;
+  /*
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 1rem;
   flex-direction: column;
+  */
 }
 
 .site-name {
@@ -24,8 +26,8 @@ header {
 
 .nav-links {
   /*float: right;*/
-  /*position: fixed;*/
-  position: static;
+  position: fixed;
+  /*position: static;*/
   top: 0px; right: 0px; /*fixes it in the top-right*/
   font-weight: bold;
   color: beige;
