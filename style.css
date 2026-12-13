@@ -29,7 +29,6 @@ header {
   position: fixed;
   /*position: static;*/
   top: 0px; right: 0px; /*fixes it in the top-right*/
-  font-weight: bold;
   color: beige;
   background-color: black;
   padding: 20px;
