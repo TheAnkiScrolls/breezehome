@@ -39,8 +39,8 @@ header {
   color: beige;
   background-color: black;
   padding: 20px;
-  position: absolute;
-  top: 0px; left: 0px; right: 0px;
+  position: relative;
+  top: 0px; right: 0px;
   /*border-color: white;
   border-width: 5px;*/
   /*margin-bottom: 5px;
