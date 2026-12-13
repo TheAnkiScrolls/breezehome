@@ -26,12 +26,17 @@ header {
 
 .nav-links {
   /*float: right;*/
-  /*position: sticky;
+  /*
+  position: sticky;
   margin-left: auto;
   width: fit-content;
-  z-index: 10; */
-  position: fixed; /*position: static;*/
+  z-index: 10;
+  */
+  /*position: static;*/
+  /*
+  position: fixed;
   top: 0px; right: 0px; /*fixes it in the top-right*/
+  */
   color: beige;
   background-color: black;
   padding: 20px;
