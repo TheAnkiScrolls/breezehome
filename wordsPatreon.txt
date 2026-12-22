@@ -1,0 +1,3105 @@
+これ(kore)                   this
+は(wa)                       as for; about; topic marker
+わ(wa)                       feminine softness/emphasis adding particle
+これは(kore wa)              as for this; about this
+何(nani)                     what
+何(nan)                      what; how many; many
+が(ga)                       marks the subject; emphasizes the subject
+を(o)                        marks the object of a verb
+私の(watashi no)             my; mine (female language if informal)
+私(watashi)                  I; me (female language if informal)
+の(no)                       possessive particle
+物(mono)                     thing (usually a tangible thing)
+もの(mono)                   thing (usually a tangible thing)
+もの(mono)                   sentence-end or conjunction that indicates reason or excuse or dissatisfaction
+よ(yo)                       adds confidence to the sentence; used when letting someone know something
+いい(ii)                     is good
+さ(sa)                       verbal exclamation mark "!"
+じゃあ(jaa)                  then; well; so; well then
+では(dewa)                   then; well; so; well then
+では(dewa)                   as for (it) being; speaking of something being
+では(dewa)                   as for a certain location; as for using a certain method
+には(niwa)                   as for a certain person (as opposed to someone else); as for a certain location/time
+には(niwa)                   in order to; for; to
+で(de)                       is and; "de" is the connective form of "da"
+で(de)                       by; using; with (marks the method)
+で(de)                       in; at; on (marks the location)
+に(ni)                       in; at; on (marks the location or time)
+に(ni)                       to; towards; into; onto (marks the direction)
+に(ni)                       by; to; from; for; with; at (marks a person)
+じゃ(ja)                     contracted casual form of "dewa"
+じゃ(ja)                     abbreviated "soreja"
+何がいい(nani ga ii)         what is good; what do you want
+とも(tomo)                   of course; certainly; ending-particle that adds confidence
+良い(yoi)                    is good
+良く(yoku)                   good; well; nicely; frequently; often
+よく(yoku)                   good; well; nicely; frequently; often
+良き(yoki)                   goodness; good
+よかった(yokatta)            was good
+良くない(yokunai)            is not good
+がいい(ga ii)                I want you to; you should
+か(ka)                       question particle
+かい(kai)                    question particle: less rough than "ka"
+が(ga)                       but; however; although
+ぞ(zo)                       verbal exclamation mark "!": adds male (anime protagonist) energy
+どうぞ(douzo)                please; kindly; by all means; of course; here you go
+ます(masu)                   verb that expresses politeness
+ましょう(mashou)             will ...; let's ...; volitional form of "masu"
+ましょうか(mashou ka)        what shall I; shall I; used to offer help
+ませんか(masen ka)           would you; do you want to; shall we
+それ(sore)                   that
+ここ(koko)                   here
+そこ(soko)                   there
+あそこ(asoko)                there
+あれ(are)                    that
+見る(miru)                   to see; to look
+見て(mite)                   (please) look!; to see and ...; te-form of "miru"
+見ろ(miro)                   look! (imperative of "miru")
+見た(mita)                   saw; looked (past of "miru")
+見ず(mizu)                   not see
+見られる(mirareru)           to be able to see
+見たくて(mitakute)           want to see and ...
+見(mi)                       looking; viewing
+てみる(te miru)              to try; see if
+てみたい(te mitai)           to want to try; to want to see if
+て見せる(te miseru)          to do and show; to prove one can by doing
+見せる(miseru)               to show; to display
+誰(dare)                     who
+おる(oru)                    to exist; to be (for people and animals) (formal or polite language)
+いる(iru)                    to exist; to be (for people and animals)
+いた(ita)                    existed; was (for people and animals)
+いて(ite)                    (please) be!; to be and ...; te-form of "iru"
+いない(inai)                 is not existing (for people and animals)
+いられる(irareru)            to be able to be; to be allowed to be
+いられない(irarenai)         to not be able to be; to not be allowed to be; to not remain
+だ(da)                       is; it is; this is; to be (casual language)
+な(na)                       is; it is; this is; to be ("da" becomes "na" if followed by a noun or the "no" or "n" particle)
+です(desu)                   is; it is; this is; to be (polite language)
+だい(dai)                    be; is (casual language, less rough than "da")
+だった(datta)                was; were (casual language)
+でした(deshita)              was; were (polite language)
+の(no)                       particle that turns the verb/i-adjective before it into a noun; the act of ... -ing; ... thing
+ん(n)                        particle that turns the verb/i-adjective before it into a noun; the act of ... -ing; ... thing
+の(no)                       feminine/childish "nda": the thing is that; the explanation is; it is; what happened is
+なの(nano)                   feminine/childish "nanda": the thing is that; the explanation is; it is; what happened is
+の(no)                       feminine/childish "noka": is it that ...?
+なの(nano)                   feminine/childish "nanoka": is it that ...?
+んです(ndesu)                the thing is that; the explanation is; it is; what happened is
+のだ(noda)                   the thing is that; the explanation is; it is; what happened is
+んだ(nda)                    the thing is that; the explanation is; it is; what happened is
+んだけど(ndakedo)            and; but (used to connect two sentences or clauses)
+なんです(nandesu)            the thing is that; the explanation is; it is; what happened is
+なのだ(nanoda)               the thing is that; the explanation is; it is; what happened is
+なんだ(nanda)                the thing is that; the explanation is; it is; what happened is
+なんだから(nandakara)        the thing is that; the explanation is; it is; what happened is
+なのか(nanoka)               is it that ...?
+のか(noka)                   is it that ...?
+のは(no wa)                  as for a certain action or verb
+なのは(na no wa)             as for the reason why something is; as for what something is
+なの(nano)                   being; the act of being; the fact that something is; the reason why something is
+のを(no o)                   when it comes to a certain action or verb
+の事(no koto)                things related to; things about
+のこと(no koto)              things related to; things about
+のかい(nokai)                is it that ...?
+なのかい(nanokai)            is it that ...?
+事(koto)                     thing; when it comes to; the idea of; the concept of
+こと(koto)                   thing; when it comes to; the idea of; the concept of
+なんて事(nante koto)         what a thing!
+なんてこと(nante koto)       what a thing!
+なんて(nante)                things like; what/how/such (emphasizes surprise or admiration)
+何て(nante)                  things like; what/how/such (emphasizes surprise or admiration)
+こっち(kotchi)               here; over here; me
+そっち(sotchi)               there; over there; you
+へ(he)                       to; towards; for
+へと(he to)                  to; towards; for
+来る(kuru)                   to come
+来て(kite)                   (please) come!; to come and ...; te-form of "kuru"
+来い(koi)                    come! (imperative of "kuru")
+来た(kita)                   came (past of "kuru")
+来れる(koreru)               to be able to come
+来させる(kosaseru)           to let (someone) come; to make (someone) come
+来よう(koyou)                will come; let's come
+準備(junbi)                  preparation; arrangements; getting ready
+準備はいい(junbi wa ii)      are you ready?; is everything ready?; the preparations are fine
+今(ima)                      now
+今の(ima no)                 the thing from just now
+駄目(dame)                   cannot; not good; hopeless
+だめ(dame)                   cannot; not good; hopeless
+速い(hayai)                  is fast; quick
+早い(hayai)                  is early; soon; fast; quick
+早く(hayaku)                 early; quickly
+この(kono)                   this ...
+そのとおり(sonotoori)        that's right
+その(sono)                   that ...
+通り(toori)                  as ...; way; manner; method
+通り(doori)                  as ...; way; manner; method
+どおり(doori)                as expected; in accordance with; following
+ちょっと(chotto)             a little; hey!
+ちょっとでも(chotto demo)    even a little bit
+待つ(matsu)                  to wait
+待て(mate)                   wait! (imperative of "matsu")
+待って(matte)                (please) wait!; to wait and ...; te-form of "matsu"
+待とう(matou)                will wait; let's wait
+待ってて(mattete)            (please) keep waiting; te-form of "matteru"
+待っていて(matteite)         (please) keep waiting; te-form of "matteiru"
+待ってる(matteru)            to be waiting
+待っている(matteiru)         to be waiting
+待っていた(matteita)         have been waiting (past of "matteiru")
+待ってた(matteta)            have been waiting (past of "matteru")
+待ちなさい(machinasai)       please wait! (polite imperative)
+待たされる(matasareru)       to be made to wait
+待たせる(mataseru)           to make someone wait
+何か(nanika)                 something
+なさい(nasai)                please do! (polite imperative)
+なさる(nasaru)               to do (polite)
+本当(hontou)                 real; true; truth
+本当に(hontou ni)            really; truly
+暗殺者(ansatsu sha)          assassin
+暗殺(ansatsu)                assassination
+者(sha)                      person
+者(mono)                     person
+だった者(datta mono)         one who was; ex-
+助け(tasuke)                 help; assistance; aid; support
+助ける(tasukeru)             to save; to rescue
+助けて(tasukete)             (please) help!; to help and ...; te-form of "tasukeru"
+助け合う(tasuke au)          to help each other; to cooperate
+助かる(tasukaru)             to be saved; to be helped
+さようなら(sayounara)        farewell; adieu; goodbye
+さん(san)                    honorific suffix that signals respect; used by strangers when addressing each other
+やった(yatta)                yay; did it (past of "yaru")
+やる(yaru)                   to do; to give; to put something somewhere
+やれる(yareru)               to be able to do; to be able to give
+やっている(yatteiru)         to be doing; to manage; to operate
+てやる(te yaru)              to do something for someone; to deal with; to do something about
+ている(te iru)               makes a verb describe the state of someone or something
+でいる(de iru)               makes a verb describe the state of someone or something
+てる(teru)                   makes a verb describe the state of someone or something
+でる(deru)                   makes a verb describe the state of someone or something
+ていられる(te irareru)       can keep doing ...; can remain doing ...
+殺す(korosu)                 to kill
+殺せ(korose)                 kill! (imperative of "korosu")
+殺して(koroshite)            (please) kill!; to kill and ...; te-form of "korosu"
+死ぬ(shinu)                  to die
+死んじゃう(shinjau)          to end up dead (casual contraction of "shinde shimau")
+死なない(shinanai)           to not die
+死んだ(shinda)               died (past of "shinu")
+死ね(shine)                  die! (imperative of "shinu")
+死す(shisu)                  to die
+死なす(shinasu)              to let someone die; to cause someone to die
+死んでいる(shindeiru)        the state of being dead; in a dead state; to be dead
+死んでる(shinderu)           the state of being dead; in a dead state; to be dead
+生きる(ikiru)                to live; to exist
+生き(iki)                    living; being alive
+生(sei)                      life; living
+生きている(ikiteiru)         the state of being alive; to be alive
+生きてる(ikiteru)            the state of being alive; to be alive
+生きていた(ikiteita)         having been in a living state (past of "ikiteiru")
+生きてた(ikiteta)            having been in a living state (past of "ikiteru")
+生きてきた(ikitekita)        have lived; have lived up to now
+かっこいい(kakkoii)          cool; attractive; good-looking; stylish
+ずっと(zutto)                forever; continuously; the whole time
+これから(korekara)           from now on; from this
+から(kara)                   from; after; because
+も(mo)                       also; even; more; already
+もう(mou)                    already; soon; more; oh my god
+泥棒(dorobou)                thief
+驚く(odoroku)                to be surprised
+驚いた(odoroita)             was surprised (past of "odoroku")
+驚き(odoroki)                surprise
+ね(ne)                       right?
+とっても(tottemo)            very; exceedingly; (not) at all
+とても(totemo)               very; exceedingly; (not) at all
+ええ(ee)                     yes; that is correct; right
+優しい(yasashii)             tender; kind; gentle
+化物(bakemono)               monster
+化け物(bakemono)             monster
+聞こえし者(kikoeshimono)     listener
+こんにちは(konnichiwa)       hello; good day
+はい(hai)                    yes; here you go
+あの(ano)                    that ...
+怠け者(namakemono)           lazy person
+怠ける(namakeru)             to be lazy
+怠けてる(namaketeru)         to be in a state of laziness; to be lazy
+怠けないで(namakenaide)      don't be lazy! (negative imperative of "namakeru")
+怠けてないで(namaketenaide)  don't be lazy! (negative imperative of "namaketeru")
+ふざける(fuzakeru)           to fool around; to have fun; to make fun of; to be ridiculous; to be absurd
+おふざけ(ofuzake)            joke; nonsense
+ちゃんと(chanto)             properly; with enthusiasm; seriously
+分かる(wakaru)               to understand; to know
+分からない(wakaranai)        not understand; not know
+分からせる(wakaraseru)       to make someone understand
+分かっている(wakatteiru)     to understand; to know
+分かってる(wakatteru)        to understand; to know
+分かっていない(wakatteinai)  don't understand; just don't get it
+分かってない(wakattenai)     don't understand; just don't get it
+分かっておろう(wakatteorou)  you surely understand; you must understand
+分かつ(wakatsu)              to divide; to separate; to share; to distribute; to distinguish
+な(na)                       right?; sentence-ending particle that adds command, emphasis or used to seek confirmation
+働く(hataraku)               to work
+働け(hatarake)               work! (imperative of "hataraku")
+働き(hataraki)               work; actions; achievement; salary
+聞こえる(kikoeru)            to hear
+聞こえた(kikoeta)            did hear (past of "kikoeru")
+聞こえ(kikoe)                how something sounds; impression; reputation
+聞こえのいい(kikoe no ii)    good sounding
+聞く(kiku)                   to hear; to ask
+訊く(kiku)                   to hear; to ask
+聞かせて(kikasete)           (please) let me hear; (please) tell me; (please) make someone listen
+と聞く(to kiku)              to hear that; to ask that
+聞きたい事(kikitai koto)     want-to-ask-thing
+どこ(doko)                   where
+どこでも(dokodemo)           anywhere
+よくやった(yokuyatta)        well done
+ないで(naide)                without; doing something without doing something else; not doing ... and doing ...
+裸(hadaka)                   naked
+結構(kekko)                  nice; quite
+なら(nara)                   if; if that's how it is then
+たら(tara)                   if; when; after; after A happens B will happen
+だら(dara)                   if; when; after; after A happens B will happen
+かったら(kattara)            if; when; after; after A happens B will happen
+たかったら(takattara)        if you want; if one wants
+なかったら(nakattara)        if not
+だったら(dattara)            if it is; if it is the case
+一体(ittai)                  what on earth?!
+一体全体(ittai zentai)       what on earth?!
+まったく(mattaku)            annoying!; absolutely; completely
+変な人(hennahito)            weird person
+変(hen)                      strange
+人(hito)                     people; person
+人(nin)                      people; person
+人(jin)                      people; person
+やめる(yameru)               to stop
+なぜ(naze)                   why; how (most formal/polite out of nande, doushite and naze)
+くれる(kureru)               to give; give me (the favor of); me
+てくれる(te kureru)          give me (the favor of); me
+でくれる(de kureru)          give me (the favor of); me
+する(suru)                   to do
+して(shite)                  (please) do!; to do and ...; te-form of "suru"
+した(shita)                  did (past of "suru")
+しろ(shiro)                  do! (imperative of "suru")
+しよう(shiyou)               will do; let's do
+としよう(to shiyou)          will do; let's do
+している(shiteiru)           doing; being in the process of doing
+してる(shiteru)              doing; being in the process of doing
+せよ(seyo)                   do! (literary command form of "suru")
+します(shimasu)              to do (polite)
+しなさい(shinasai)           do it
+しない(shinai)               don't do
+したい(shitai)               want to do
+したかった(shitakatta)       wanted to do
+したくない(shitakunai)       don't want to do
+したかったところ(shitakatta tokoro)  was just at the point of wanting to; had been wanting to
+される(sareru)               to be done (to someone or something)
+せん(sen)                    not do; negative form of suru
+降参(kousan)                 surrender
+たくさん(takusan)            a lot, enough
+神(kami)                     god
+神(shin)                     god; spirit
+悪い(warui)                  is bad
+悪さ(warusa)                 badness; mean mischief
+悪(aku)                      evil; wickedness
+な(na)                       not; do not
+無(mu)                       nothing; un-; non-
+無い(nai)                    is not; nonexistent
+ない(nai)                    is not; nonexistent
+なく(naku)                   without
+もなく(mo naku)              also without
+なかった(nakatta)            was not
+たい(tai)                    want; is making (someone or something) wanting to
+たくない(takunai)            don't want to
+たくもない(takumonai)        don't even want to; have no desire to
+たかった(takatta)            wanted to
+遊び(asobi)                  play; hang out
+遊ぶ(asobu)                  to play; to hang out
+嫌い(kirai)                  hated; disliked
+嫌う(kirau)                  to hate
+あいつら(aitsura)            they; those guys
+意地悪(ijiwaru)              malicious; mean; unkind
+だから(dakara)               that's why; so; because of; the reason is
+そう(sou)                    appearing that; seeming that
+そう(sou)                    so; to that extent
+そうさ(sou sa)               yep; that's right
+そうです(sou desu)           that's right; it looks to me; people say; I heard; hearsay
+そうだ(sou da)               that's right; it looks to me; people say; I heard; hearsay
+そうね(sou ne)               that's right; it looks to me (female language) ("sou da ne" is more like something a male would say)
+そうとも(soutomo)            exactly right!; of course
+面白い(omoshiroi)            is funny; interesting; amusing
+我々(wareware)               we
+我(ware)                     I; me; oneself; you
+我ら(warera)                 we; us
+友達(tomodachi)              friends
+勝つ(katsu)                  to win; to gain victory
+勝てる(kateru)               to win
+勝ち(kachi)                  win; victory
+じゃない(janai)              is not; isn't it?
+ではない(dewanai)            is not (is same as "janai" but more formal)
+じゃあない(jaanai)           is not (colloquial form of "dewanai")
+ではありません(dewa arimasen)  is not (polite language)
+下さる(kudasaru)             to give; to bestow; to kindly do for one
+下さい(kudasai)              please (give me)
+て下さい(te kudasai)         please do (give me)
+を下さい(o kudasai)          please give me
+守る(mamoru)                 to protect; to keep (a promise); to obey
+護り(mamori)                 protection; defense; charm; amulet; talisman
+とりあえず(toriaezu)         for now; at least
+しまう(shimau)               to finish; to do accidentally; to end up doing; to put away
+ちゃった(chatta)             casual contraction of the past form of "shimau"
+ちゃ(cha)                    casual contraction of "te shimau"
+じゃ(ja)                     casual contraction of "de shimau"
+行く(iku)                    to go
+行け(ike)                    go! (imperative of "iku")
+行った(itta)                 went (past of "iku")
+行こう(ikou)                 will go; let's go
+行ける(ikeru)                to be able to go
+行かない(ikanai)             not go; to not go
+行けない(ikenai)             can not go; bad; hopeless; must not
+行かないで(ikanaide)         don't go
+行こうと(ikou to)            wherever (someone) goes
+ゆけ(yuke)                   go
+に行く(ni iku)               to go do
+行ってくる(ittekuru)         to go and then come back; see you later
+あっち(atchi)                there; over there; that person
+それで(sorede)               so; therefore; and; then
+これで(korede)               here; with this
+ぜ(ze)                       verbal exclamation mark "!": adds male (anime protagonist) energy
+射手(shashu)                 archer
+失礼(shitsurei)              impoliteness; discourtesy; excuse me for leaving
+たぶん(tabun)                probably; maybe; I think
+多分(tabun)                  probably; maybe; I think
+女性(josei)                  woman
+達(tachi)                    pluralizing suffix
+大好き(daisuki)              liking very much; adoring
+大(dai)                      big; large
+大(oo)                       big; large
+声(koe)                      voice
+声(sei)                      voice
+本物(honmono)                real
+力(chikara)                  power; strength; ability
+力(ryoku)                    power; strength; ability
+まさか(masaka)               something unexpected; emergency; never!
+笑う(warau)                  to laugh
+笑える(waraeru)              to laugh; to be funny; to be laughable
+笑われた(warawareta)         was laughed at
+痛い(itai)                   is painful
+痛む(itamu)                  to feel pain; to be damaged
+痛み(itami)                  pain; damage
+痛くない(itakunai)           doesn't hurt
+と(to)                       if; whenever A happens then B always happens
+と(to)                       and
+と(to)                       with
+と(to)                       that; to say that; marks a quote: about something that was said or heard or thought etc.
+っと(tto)                    I think; I will; shortened "to omou" or "to iu" etc.
+いてて(itete)                ouch
+や(ya)                       casual sentence-ending particle
+言う(iu)                     to say
+いう(iu)                     to say
+言い(ii)                     says ... and; literary connective form of "iu"
+言える(ieru)                 to be able to say
+言った(itta)                 said (past of "iu")
+言って(itte)                 (please) say!; to say and ...; te-form of "iu"
+いわせる(iwaseru)            to let (someone) say; to make (someone) say
+言わせれば(iwasereba)        if you ask someone; if you make someone say; if you let someone say
+言わない(iwanai)             to not say; can't say
+言われる(iwareru)            to be told
+言いに来た(ii ni kita)       came to tell
+言いに来て(ii ni kite)       (please) come tell me
+とも言う(to mo iu)           also called; you can also say
+とも言う(to mo ieru)         you could also say; you could say
+言うとおり(iu toori)         as (someone) says
+彼(kare)                     he/him
+彼ら(karera)                 they/them
+忙しい(isogashii)            is busy
+ご(go)                       honorific that adds politeness to a word
+用(you)                      business; task; use; purpose
+受ける(ukeru)                to receive; to accept
+受け取る(uketoru)            to receive; to accept; to take
+受け続ける(ukutsuzukeru)     to continue to receive
+子供(kodomo)                 child
+子(ko)                       child
+子ら(kora)                   children
+ら(ra)                       pluralizing suffix
+ほしい(hoshii)               to want
+欲しい(hoshii)               to want
+てほしい(te hoshii)          to want someone or something to
+欲しがる(hoshigaru)          to appear to want to have something; to obviously want; to seem to want
+もっと(motto)                more
+ある(aru)                    to exist; to be (for inanimate objects); to happen
+貴方(anta)                   you
+あんた(anta)                 you
+あなた(anata)                you; dear; honey
+貴方(anata)                  you; dear; honey
+貴方の(anata no)             your; yours
+あなたの(anata no)           your; yours
+さあ(saa)                    pausing-to-think; well; hmmm; I'm not sure; I don't know
+話す(hanasu)                 to speak
+話せ(hanase)                 speak! (imperative of "hanasu")
+話して(hanashite)            (please) speak!; to speak and ...; te-form of "hanasu"
+話(hanashi)                  speech; talk; what one is talking about; story
+話(banashi)                  speech; talk; what one is talking about; story
+話し合う(hanashi au)         to discuss; to talk together
+話し合い(hanashi ai)         discussion; talk
+程度(teido)                  level; standard; grade; amount; your best
+ある程度(aru teido)          to some extent; to a certain extent
+離れる(hanareru)             to stay away; to be separated; to let go
+持ってる(motteru)            to have; to hold
+持つ(motsu)                  to have; to hold
+もたない(motanai)            not hold; can't handle
+持物(mochimono)              belongings; things one is carrying
+持ち物(mochimono)            belongings; things one is carrying
+持たせる(motaseru)           to let someone have; to have someone hold
+見つける(mitsukeru)          to find; to discover
+見つけ出す(mitsukedasu)      to find out; to discover; to locate
+かしら(kashira)              I wonder; how about (female language)
+何かしら(nani kashira)       something; somehow
+どう(dou)                    how; in what way; what
+どうだ(douda)                how's that; just how ... is it
+ちょうだい(choudai)          please (give me); please (do for me) (female language)
+構わない(kamawanai)          don't care about; don't mind; doesn't matter; whatever; wherever; leave me
+かなわない(kanawanai)        no match for; cannot stand; unable to
+お(o)                        honorific that adds politeness to a word
+お願い(onegai)               request; favor; wish
+願い(negai)                  desire; wish; hope
+願う(negau)                  to desire; to wish; to hope
+ただ(tada)                   just; ordinary; only; free of charge
+終わり(owari)                end
+終わる(owaru)                to end; to finish
+終わらせる(owaraseru)        to make something end; to finish something
+終える(oeru)                 to end; to finish
+お前(omae)                   you
+よし(yoshi)                  alright; OK
+ども(domo)                   derogatory suffix used to refer to a group of people
+め(me)                       derogatory suffix that conveys a sense of disdain or contempt
+まだ(mada)                   still
+まだまだ(madamada)           still; much more; still a long way to go
+元気(genki)                  healthy
+答え(kotae)                  answer
+答える(kotaeru)              to answer
+応える(kotaeru)              to answer; to affect; to take a toll
+こたえる(kotaeru)            to answer; to affect; to take a toll
+それに(soreni)               in addition; moreover; besides; and
+ようこそ(youkoso)            welcome
+素晴らしい(subarashii)       is wonderful
+闇の一党(yamino-ito)         dark brotherhood
+だろうな(darouna)            don't you think; probably
+だろう(darou)                seems; I think; I guess; right?
+だろ(daro)                   seems; I think; I guess; right?
+考える(kangaeru)             to think
+考え(kangae)                 idea; thinking
+考えさせられる(kangaesaserareru)  to be made to think; to be given food for thought
+と考える(to kangaeru)        to think that
+と考えている(to kangaeteiru) to be thinking that
+おいしい(oishii)             is tasty; nice; attractive (opportunity)
+おいしかった(oishikatta)     was tasty
+実に(jitsuni)                indeed; very
+すごい(sugoi)                amazing; tremendous
+すごさ(sugosa)               terrible; amazing; very
+すごく(sugoku)               very; extremely
+戦い(tatakai)                fight
+戦う(tatakau)                to fight
+好き(suki)                   likable; lovable
+好かない(sukanai)            don't like; not likable
+好きにする(suki ni suru)     to do as one likes
+おめでとう(omedetou)         congratulations
+おめでとうございます(omedetou gozaimasu)  congratulations (polite language)
+ボス(bosu)                   boss
+静か(shizuka)                quiet
+静かに(shizukani)            quietly; calmly; be quiet!
+物静か(monoshizuka)          quiet; still; calm
+今日(kyou)                   today
+クソ(kuso)                   shit
+くそ(kuso)                   shit
+服(fuku)                     clothes
+着る(kiru)                   to wear (from the shoulders down)
+おい(oi)                     hey!; come on! (casual male language)
+何者(nanimono)               who; what kind of person
+やっと(yatto)                finally; only just; barely
+つまり(tsumari)              in other words
+えっと(etto)                 uhh; errr
+貴様(kisama)                 you (not polite)
+何でもない(nandemonai)       nothing; of no concern; easy
+何でも(nandemo)              anything; any; whatever
+なんでも(nandemo)            anything; any; whatever
+信じる(shinjiru)             to believe
+信じられる(shinjirareru)     to be able to believe
+頼む(tanomu)                 to request; to beg; to ask
+こんな(konna)                like this; this sort of; this kind of
+そんな(sonna)                like that; that sort of; no way!
+なる(naru)                   to become
+成る(naru)                   to become
+なれる(nareru)               to be able to become
+なれない(narenai)            can not become; to not be able to become
+ならない(naranai)            not become; won't be; must not; should not
+ならないで(naranaide)        don't make it become
+ならん(naran)                not become; won't be; must not; should not
+まずい(mazui)                is bad (taste); awful; unpleasant
+マズイ(mazui)                is bad (taste); awful; unpleasant
+素敵(suteki)                 lovely; wonderful; nice; great
+真の(shin no)                true ...; real
+真なる(shin naru)            true
+真に(shin ni)                truly; really; genuinely; indeed
+方(kata)                     direction; way; person (polite); method
+がた(gata)                   pluralizing suffix (polite and respectful language)
+方(hou)                      direction; way
+お方(okata)                  person (respectful language); lady; gentleman
+そういう事(sou iu koto)      that's how it is; I see; is that so?
+奴(yatsu)                    guy; he; she
+奴ら(yatsura)                they; those guys
+やつ(yatsu)                  guy; thing; one
+ひどい(hidoi)                cruel; heartless; violent; very bad
+クズ(kuzu)                   trash; scum
+屑(kuzu)                     trash; scum
+よく来た(yoku kita)          welcome
+知る(shiru)                  to know
+知られている(shirarete iru)  known (for)
+知られています(shirarete imasu) known (for)
+知ってる(shitteru)           to know; to be aware of
+知っている(shitteiru)        to know; to be aware of
+知って(shitte)               (please) know!; to know and ...; te-form of "shiru"
+誰か(dareka)                 someone; somebody
+かわいい(kawaii)             cute; adorable; charming
+可愛い(kawaii)               cute; adorable; charming
+時期(jiki)                   time; season; period; phase; stage
+覚える(oboeru)               to memorize; to remember
+覚え(oboe)                   memory; experience
+もちろん(mochiron)           of course
+でしょう(deshou)             isn't it?; right?; it seems
+エルフ(erufu)                elf
+ようやく(youyaku)            finally
+危ない(abunai)               dangerous
+何とか(nantoka)              something; somehow
+なんとか(nantoka)            something; somehow
+何とかする(nantoka suru)     somehow do; figure something out
+なんとかする(nantoka suru)   somehow do; figure something out
+何とかできる(nantoka dekiru) somehow can; can handle somehow
+なんとかできる(nantoka dekiru) somehow can; can handle somehow
+見える(mieru)                to be seen; to be visible
+のかな(kana)                 I wonder; is it?; I hope that (if with a negative)
+かな(kana)                   I wonder; is it?; I hope that (if with a negative)
+ないかな(nai kana)           I hope that; I wonder if
+さて(sate)                   well; now; then
+こちら(kochira)              this way; this direction; this (one)
+そちら(sochira)              that way; that direction; that (one)
+皆(mina)                     everyone; everything
+みんな(minna)                everyone; everything
+皆の者(mina no mono)         everybody
+誰も(daremo)                 everyone; someone
+どうして(doushite)           why; how
+なんで(nande)                why; how (most casual out of nande, doushite and naze)
+また(mata)                   again
+会う(au)                     to meet
+会おう(aou)                  let's meet; will meet
+会い(ai)                     meeting
+会いたい(aitai)              want to meet; to miss someone
+会える(aeru)                 to be able to meet
+合う(au)                     to meet; to suit; to match; to be profitable
+合わない(awanai)             doesn't suit; doesn't match
+泣く(naku)                   to cry
+ありがとうございます(arigatou gozaimasu) thank you (polite)
+ありがとう(arigatou)         thank you (casual)
+おじ(oji)                    uncle
+叔父(oji)                    uncle
+どうも(doumo)                thank you; really; quite; somehow; greetings
+給う(tamau)                  to do; to give (respectful or polite language)
+給え(tamae)                  please; please do; please give
+たまえ(tamae)                please; please do; please give
+したまえ(shitamae)           please do
+給わんことを(tamawan koto o)  may it be so
+何も(nanimo)                 (not) anything; nothing
+何もない(nanimonai)          nothing
+みたい(mitai)                seems; -like; sort of
+手間賃(temachin)             payment (for labor); pay; charge; wages
+どうもありがとう(doumo arigatou)  thank you very much
+なるほど(naruhodo)           I see; that's right; indeed
+方がいい(hou ga ii)          it is better to
+方がよく(hou ga yoku)        it is better to
+方がマシ(hou ga mashi)       it is better to
+方がまし(hou ga mashi)       it is better to
+マシ(mashi)                  better; preferable
+増し(mashi)                  better; preferable
+まし(mashi)                  better; preferable
+私(watakushi)                I (female and/or very formal first person pronoun)
+私(atashi)                   I; me (female term or language)
+ですから(desu kara)          because of; the reason is
+野郎(yarou)                  guy; buddy (can be derogatory)
+とにかく(tonikaku)           anyway
+どこか(dokoka)               somewhere; in some way
+みたこと(mita koto)          thing-seen-before
+見た事(mita koto)            thing-seen-before
+聞いたこと(kiita koto)       thing-heard-before
+聞いたことがある(kiita koto ga aru)  I've heard of it before
+たことがある(ta koto ga aru)  to have done something before
+だことがある(da koto ga aru)  to have done something before
+はず(hazu)                   should; already; in the past; supposed (to be); must
+任せる(makaseru)             to entrust (someone) with
+まかせる(makaseru)           to entrust (someone) with
+まかせよ(makaseyo)           leave it to (literary command form of "makaseru")
+置く(oku)                    to put; to place; to do something in advance; lo let; to leave
+置いて(oite)                 put
+ておく(te oku)               to do something in advance; to do something for the future
+ておいて(te oite)            after doing; after having done
+にしておく(ni shite oku)     make sure something is/stays a certain way; leave it alone; put it down; take it as it is
+嬉しい(ureshii)              happy; glad; pleased
+うれしい(ureshii)            happy; glad; pleased
+お会いできる(o ai dekiru)    to have the opportunity to meet; to be able the meet
+ありがたい(arigatai)         grateful; thankful
+有り難い(arigatai)           grateful; thankful
+耐え難い(taegatai)           unbearable; intolerable
+難い(katai)                  difficult; hard
+堅い(katai)                  hard; strong; firm
+固い(katai)                  hard; strong; firm
+恥ずかしながら(hazukashinagara)  embarrassingly; shamefully
+恥ずかしい(hazukashii)       embarrassing
+父さん(tousan)               father
+父ちゃん(touchan)            dad; papa
+母さん(kaasan)               mother
+嫌(iya)                      disliking; not wanting; unpleasant; no
+いや(iya)                    disliking; not wanting; unpleasant; no
+かどうか(kadouka)            whether or not; if
+恋しい(koishii)              yearned for; longed for; missed
+恋人(koibito)                lover; sweetheart; boyfriend; girlfriend
+恋(koi)                      (romantic) love
+頂く(itadaku)                to receive; to get; to accept; to eat; to drink
+いただく(itadaku)            to receive; to get; to accept; to eat; to drink
+いただける(itadakeru)        to be able to receive
+いただければ(itadakereba)    please do; if you would kindly; if one is able to receive
+ていただく(te itadaku)       to receive the favor of someone doing something
+でいただく(de itadaku)       to receive the favor of someone doing something
+ていただける(te itadakeru)   to be able to receive the favor of someone doing something
+でいただける(de itadakeru)   to be able to receive the favor of someone doing something
+ていただけますか(te itadakemasu ka)  can you do me a favor and; can you please
+でいただけますか(de itadakemasu ka)  can you do me a favor and; can you please
+ありがたく頂きます(arigataku itadakimasu)  thank you; I will gratefully accept it
+おはようございます(ohayou gozaimasu)  good morning (polite)
+おはよう(ohayou)             good morning (casual)
+少ない(sukunai)              few; little; small (amount)
+により(ni yori)              according to; because of
+による(ni yoru)              depending on; because of; according to
+にもよる(ni mo yoru)         also depending on; also because of
+より(yori)                   ... is less; compared to (word before "yori")
+よりも(yorimo)               ... is less; compared to (word before "yorimo")
+の方が(no hou ga)            ... is more
+の方(no hou)                 the one; it is ... who is; it is ... that is
+の方に(no hou ni)            towards the direction of; on the side of; on this one
+もらえる(moraeru)            to be able to receive; could you give me; can I receive
+貰える(moraeru)              to be able to receive; could you give me; can I receive
+もらう(morau)                to take; to get; to receive; to get someone to do something
+貰う(morau)                  to take; to get; to receive; to get someone to do something
+てもらう(te morau)           to have someone do something; to receive the favor of someone doing something
+ないでもらおうか(naide moraou ka)  do not do; I'd like you to not; to ask someone not to do something
+など(nado)                   like ...; such as; et cetera; or something; for example
+なざ(nazo)                   (absurd) things like; such a (trivial) thing as
+そして(soshite)              and; and then; thus; and now
+らしい(rashii)               seeming ...; -ish; like a ...
+久しぶり(hisashiburi)        a long time (since the last time); it's been a long time
+良くする(yoku suru)          to treat well; to improve; to do often; to do well
+どれぐらい(doregurai)        how much; how long; how far
+どれくらい(dorekurai)        how much; how long; how far
+どれどれ(dore dore)          which; well; now
+どれ(dore)                   which (of three or more)
+どれも(doremo)               any; all; every; both; either
+どれほど(dorehodo)           how much; how many; no matter how much; (not) many
+について(ni tsuite)          about; on; regarding; per; for every
+に就いて(ni tsuite)          about; on; regarding; per; for every
+嘘(uso)                      lie
+嘘をつく(uso o tsuku)        to lie
+嘘つき(uso tsuki)            liar
+わけない(wakenai)            cannot; impossible; there's no way
+わけがない(wake ga nai)      cannot; impossible; there's no way
+訳にはいかない(wake ni wa ikanai) cannot; impossible; there's no way
+わけには行かない(wake ni wa ikanai) cannot; impossible; there's no way
+わけにはいかない(wake ni wa ikanai) cannot; impossible; there's no way
+わけにはいけない(wake ni wa ikenai) cannot; impossible; there's no way
+わけにはいきません(wake ni wa ikimasen) cannot; impossible; there's no way
+わけにもいかなくて(wake ni mo ikanakute) cannot; impossible; there's no way
+というわけ(to iu wake)       in other words; that is to say; this means that
+ってわけ(tte wake)           in other words; that is to say; this means that
+ってたわけ(tteta wake)       in other words; that is to say; this means that
+訳じゃない(wake janai)       it is not the case that; it does not mean that
+わけじゃない(wake janai)     it is not the case that; it does not mean that
+訳ではない(wake de wa nai)   it is not the case that; it does not mean that
+わけではない(wake de wa nai) it is not the case that; it does not mean that
+訳(wake)                     reason; ... is the reason why; as expected
+わけ(wake)                   reason; ... is the reason why; as expected
+わけだ(wake da)              as expected; ... is the reason why
+訳がある(wake ga aru)        there is a reason
+そういうわけで(sou iu wake de)  so; for that reason
+強請(yusuri)                 blackmail; extortion
+いつも(itsumo)               always
+楽しみ(tanoshimi)            enjoyment; looking forward to; anticipation
+楽しい(tanoshii)             enjoyable; fun; pleasant; happy
+楽しむ(tanoshimu)            to enjoy; to look forward to
+ため(tame)                   sake; purpose; benefit; consequence; concerning
+ために(tameni)               sake; purpose; benefit; consequence; concerning
+のため(notame)               therefore; because of (word or sentence before "notame")
+俺(ore)                      I; me (male term or language)
+させる(saseru)               to make someone do; to allow someone to do
+させて(sasete)               let someone
+させてあげて(sasete agete)   let them
+させてくれ(sasete kure)      let me
+させない(sasenai)            not let someone
+させたい(sasetai)            want to let someone; want to have someone do
+そのようだ(sono you da)      that seems to be the case
+ようだ(you da)               it seems that; it appears that; is like; is similar to
+
+僕(boku)                     I; me (male term or language)
+いいや(iiya)                 no; nope
+じゃあね(jaane)              see you; bye; ciao (familiar language)
+じゃあな(jaana)              see you; bye; ciao (familiar language)
+それじゃ(soreja)             goodbye; well then; and with that; as for that; so
+それでは(soredewa)           goodbye; well then; and with that; as for that; so
+それではここで(soredewa koko de)  well then, let's end here
+またね(matane)               bye; see you later
+またな(matana)               bye; see you later
+話せる(hanaseru)             to be able to speak; can speak
+話せない(hanasenai)          to not be able to speak; can't speak
+話さない(hanasanai)          to not speak; not speak
+話さないで(hanasanaide)      do not speak
+なあ(naa)                    hey; listen; look; say
+こいつ(koitsu)               he; she; this guy; this person; hey; you; damn you!
+どうかした(doukashita)       is something wrong?; slightest; mere; trivial; some; chance
+そりゃ(sorya)                very; extremely; that is
+こら(kora)                   hey!
+ほら(hora)                   look!; see!; here!; there!; hey!
+こんばんは(konbanwa)         good evening
+戻る(modoru)                 to turn back; to return; to go back
+戻り(modori)                 return
+どんな(donna)                what kind
+やって来る(yattekuru)        to come; to show up; to arrive at the present; to get where one is
+出る(deru)                   to leave; to exit; to occur; to move forward
+出ない(denai)                not coming out; not leaving
+出られる(derareru)           to be able to leave; to make someone leave; to let someone leave
+出られない(derarenai)        to not be able to leave; to not let someone leave
+出(de)                       going out; origins; background
+出す(dasu)                   to take out; to get out; to pay (money)
+出せる(daseru)               to be able to take out; to be able to get out
+それもそうだ(sore mo sou da)  that too is so; you have a point; that's true; that makes sense
+あんな(anna)                 like that; that sort of; that kind of
+無駄(muda)                   pointless; futile
+お嬢(ojou)                   young lady; (another's) daughter (polite language)
+様(sama)                     honorific suffix that indicates deep respect for deities, guests, clients, etc.
+残念(zannen)                 regrettable; unfortunate
+食べる(taberu)               to eat
+食べ物(tabemono)             food
+若い(wakai)                  is young
+若者(wakamono)               young person
+若いの(wakai no)             young person
+気をつける(ki o tsukeru)     to be careful
+でもない(demo nai)           isn't even; isn't either
+よくある(yoku aru)           to often be the case; to occur frequently; to be common; to be popular
+一番(ichiban)                number one; the most
+使う(tsukau)                 to use
+使い(tsukai)                 use
+使える(tsukaeru)             to be usable
+使えば(tsukaeba)             if you use
+なくてはいきえない(nakute wa ikenai)  have to; must; if I don't ...
+なくちゃいけない(nakucha ikenai)  have to; must; if I don't ...; casual contraction of "nakute wa ikenai"
+なくちゃだめ(nakucha dame)   have to; must; if I don't ...; casual contraction of "nakute wa dame"
+なくては(nakute wa)          have to; must; if I don't ...
+なくちゃ(nakucha)            have to; must; if I don't ...; casual contraction of "nakute wa"
+てはいけない(te wa ikenai)   must not; shouldn't; can't; may not
+ではいけない(de wa ikenai)   must not; shouldn't; can't; may not
+ちゃいけない(cha ikenai)     must not; shouldn't; can't; may not; casual contraction of "te wa ikenai"
+じゃいけない(ja ikenai)      must not; shouldn't; can't; may not; casual contraction of "de wa ikenai"
+てはだめ(te wa dame)         must not; shouldn't; can't; may not
+ちゃだめ(cha dame)           must not; shouldn't; can't; may not; casual contraction of "te wa dame"
+じゃだめ(ja dame)            must not; shouldn't; can't; may not; casual contraction of "de wa dame"
+狩(kari)                     hunt
+狩(gari)                     hunt
+やしない(yashinai)           not; not at all; doesn't even; doesn't at all
+せいで(sei de)               because of
+せい(sei)                    because of
+すべて(subete)               everything; all; the whole
+向かう(mukau)                to face; head towards; meant for
+向かい(mukai)                heading towards (and ...)
+向かって(mukatte)            towards; (please) head towards!; to head towards and ...; te-form of "mukau"
+向かっている(mukatte iru)    on the way
+向く(muku)                   to turn toward; to head towards
+向き(muki)                   direction; suitable for; tendency; nature (of a request or desire)
+逃げる(nigeru)               to run away; to flee
+逃がす(nigasu)               to miss (a chance); to set free; to let go; to release
+邪魔(jama)                   bother; hindrance; nuisance
+無理(muri)                   impossible; irrational
+盾(tate)                     shield
+家(ie)                       house
+家(ke)                       family (after a surname); house
+家(uchi)                     one's house; one's home
+家々(ie ie)                  each house; every house; many houses
+にする(ni suru)              to decide to; to turn into
+進む(susumu)                 to go forward; to keep going
+進める(susumeru)             to advance; to move forward; to raise
+進んで(susunde)              willingly; voluntarily
+あれやこれや(areya koreya)   this and that; a bit of this, a bit of that
+私が何をしたっていうんだ(watashi ga nani o shita tte iu nda)  what are you saying I did?
+今度は何だっていうんだ(kondo wa nan da tte iu nda)  what are you saying it is this time?
+っていうのは(tte iu no wa)   as for; what it means is; how about?
+というのは(to iu no wa)      as for; what it means is; how about?
+ってのは(tte no wa)          as for; what it means is; how about?
+ってこと(tte koto)           this means; in other words; the fact that
+という事(to iu koto)         this means; in other words; the fact that
+ということ(to iu koto)       this means; in other words; the fact that
+という事は(to iu koto wa)    so this means; about what this means
+っていう事は(tte iu koto wa)  so this means; about what this means
+ってもん(tte mon)            as for; the thing called; something like; this means
+ってもの(tte mono)           as for; the thing called; something like; this means
+というもの(to iu mono)       as for; the thing called; something like; this means
+というのか(to iu no ka)      are you saying that; does it mean that; is it true that
+というの(to iu no)           are you saying that; does it mean that; is it true that
+っていうの(tte iu no)        are you saying that; does it mean that; is it true that
+って言うのか(tte iu no ka)   are you saying that; does it mean that; is it true that
+っていうんだ(tte iu nda)     what are you saying?; it is said that
+って言うんだい(tte iu ndai)  what are you saying?; it is said that
+というんだ(to iu nda)        what are you saying?; it is said that
+と言うか(toiuka)             or perhaps I should say; I mean; or rather; or better
+というか(toiuka)             or perhaps I should say; I mean; or rather; or better
+っていうか(tte iu ka)        or perhaps I should say; I mean; or rather; or better
+といいます(to iimasu)        to say that; to be called; so-called; to mean; it is said that; the idea that
+と言います(to iimasu)        to say that; to be called; so-called; to mean; it is said that; the idea that
+っていう(tte iu)             to say that; to be called; so-called; to mean; it is said that; the idea that
+って言う(tte iu)             to say that; to be called; so-called; to mean; it is said that; the idea that
+という(to iu)                to say that; to be called; so-called; to mean; it is said that; the idea that
+と言う(to iu)                to say that; to be called; so-called; to mean; it is said that; the idea that
+って(tte)                    to say that; casual form of "to iu"; to be called; to mean; it is said that; the idea that
+って(tte)                    as for; in my opinion; casual form of "wa" or "to iu no wa"
+って(tte)                    that; casual form of "to"; marks a quote: about something that was said or heard or thought etc.
+ってのに(tte noni)           even though
+というのに(to iu noni)       even though
+っていうのに(tte iu noni)    even though
+だと言う(da to iu)           to say that (something) is
+だと(dato)                   to say that (something) is
+だって(datte)                to say that (something) is; because; but
+何と言う(nantoiu)            how (amazing, beautiful, etc.); nothing worth mentioning; what is (it) called
+何という(nantoiu)            how (amazing, beautiful, etc.); nothing worth mentioning; what is (it) called
+何と言うか(nantoiuka)        how should I put it?; well, you know; like; what is said
+何というか(nantoiuka)        how should I put it?; well, you know; like; what is said
+何ということ(nantoiukoto)    expresses strong emotion: shock, disbelief or admiration
+何という事(nantoiukoto)      expresses strong emotion: shock, disbelief or admiration
+何だと(nandato)              what did you just say (to me)?; what's that?
+なんだと(nandato)            what did you just say (to me)?; what's that?
+どういう(dou iu)             what; what kind of; what sort of
+どういうこと(dou iu koto)    what; what does this mean
+暇(hima)                     spare time; free time; leisure
+教える(oshieru)              to teach; to instruct
+教えられる(oshierareru)      to be able to be taught; can be taught
+教えられることなら(oshierareru koto nara) if it's something that I can teach
+教え(oshie)                  teachings; instruction
+名前(namae)                  name
+名(na)                       name
+名を出す(na o dasu)          to mention a name
+愛(ai)                       love; affection; care
+愛す(aisu)                   to love
+気のせい(ki no sei)          (just) one's imagination
+前に(maeni)                  in front; before; ago
+前(mae)                      in front; before; ago
+前よりもっと(mae yori motto) more than before
+前(zen)                      previous; before
+べき(beki)                   should
+すべき(subeki)               should do; ought to do
+あるべき(aru beki)           should be; should exist
+エリシフはどうすべきか(erishifu wa dou subeki ka)  what should Elisif do
+そろそろ(sorosoro)           it's about time
+ないと(naito)                must; have to; if not (used when a consequence always happens)
+大きい(ookii)                big; loud
+大き(ooki)                   great; large; very much
+急ぐ(isogu)                  to hurry
+急いで(isoide)               hurriedly; in haste; in a rush; quickly
+急ぎ(isogi)                  haste; hurry
+かも(kamo)                   maybe
+知れない(shirenai)           don't know
+知らん(shiran)               don't know
+知れる(shireru)              to become known; to come to light; to be understood
+知らない(shiranai)           not know; unknown; I don't care; that's irrelevant; whatever
+かも知れない(kamoshirenai)   maybe
+でも(demo)                   but
+でも(demo)                   or something; perhaps
+問題(mondai)                 problem
+といえば(to ieba)            if you say; if you were to put it that way; speaking of; as for
+と言えば(to ieba)            if you say; if you were to put it that way; speaking of; as for
+少し(sukoshi)                a little bit
+もう少し(mousukoshi)         a bit more; a bit longer
+だけ(dake)                   just; only; enough
+くさい(kusai)                stinks; smells
+臭い(kusai)                  stinks; smells
+臭い(nioi)                   smell; scent
+匂い(nioi)                   smell; scent
+臭う(niou)                   to smell (good or bad)
+におい(nioi)                 smell; scent
+毎度ありがとうございます(maido arigatou gozaimasu) thank you for your continued patronage
+毎度ありがとう(maido arigatou) thank you for your continued patronage
+まいどあり(maidoari)         thank you for your continued patronage
+男(otoko)                    man
+女(onna)                     woman
+1人(hitori)                  one person; one person alone
+一人(hitori)                 one person; one person alone
+独り(hitori)                 one person; one person alone
+ひとり(hitori)               one person; one person alone
+忘れる(wasureru)             to forget
+明日(ashita)                 tomorrow
+明日(asu)                    tomorrow
+あげる(ageru)                to give; give you (the favor of); you; to raise; to elevate
+上げる(ageru)                to give; give you (the favor of); you; to raise; to elevate
+挙げる(ageru)                to give; to raise; to mention (someone's name)
+てあげる(te ageru)           give you (the favor of); you
+書く(kaku)                   to write
+書かれる(kakareru)           to be written; to be able to write
+どの(dono)                   which; whichever
+にも(nimo)                   also; too; as well
+メモにも書いたけど(memo nimo kaita kedo)  also written in the memo but..
+お前に明日は来ない(omae ni asu wa konai)  tomorrow will not come for you
+恩(on)                       favor; gratitude
+恩に着る(on ni kiru)         to feel indebted to
+怖い(kowai)                  scary; frightening
+怖がる(kowagaru)             to be afraid (of); to fear; to be frightened (of)
+いつ(itsu)                   when
+何時(itsu)                   when
+帰ってくる(kaettekuru)       to return; to come back
+帰る(kaeru)                  to go home; to return
+還る(kaeru)                  to go home; to return
+生き返る(ikikaeru)           to revive; to be restored to life
+飲む(nomu)                   to drink
+呑める(nomeru)               to be drinkable
+のまれた(nomareta)           was swallowed
+時(toki)                     time; moment
+時に(tokini)                 sometimes
+一時(ittoki)                 once; one time (in the past); a (short) time; moment
+まで(made)                   until
+別れ(wakare)                 parting; separation; farewell
+お別れ(owakare)              parting; separation; farewell
+別れる(wakareru)             to part (of people); to separate
+お帰り(okaeri)               return; welcome home
+お帰りなさい(okaerinasai)    welcome home 
+できる(dekiru)               to be able; to be possible
+できた(dekita)               of fine character; upright; mature; admirable
+できん(dekin)                can't
+できれば(dekireba)           if possible
+できるだけ(dekiru dake)      as much as possible
+立つ(tatsu)                  to stand
+建つ(tatsu)                  to be built; to be erected
+ですが(desu ga)              but; however; although
+ば(ba)                       if; if maybe; if only; must
+ねば(neba)                   if; if maybe; if only; must (formal or old-fashioned language)
+あれば(areba)                if there is; if it is; if it's available
+ければ(kereba)               if; if only; if maybe
+けりゃ(kerya)                if; if only; if maybe (casual form of kereba)
+なければ(nakereba)           if not; have to; must
+でなければ(de nakereba)      if there is no; if it is not; otherwise
+なきゃ(nakya)                if not (casual form of nakereba)
+なけりゃ(nakerya)            if not (casual form of nakereba)
+なきゃならない(nakya naranai)  have to; must
+なきゃならん(nakya naran)    have to; must
+なきゃだめ(nakya dame)       have to; must
+あるか(aru ka)               is there?
+でなけりゃ(denakerya)        otherwise
+りゃよかった(rya yokatta)    would be good if
+りゃいい(rya ii)             would be good if
+りゃあいい(ryaa ii)          would be good if
+りゃ(rya)                    colloquial contraction of "ireba" meaning "if" or "if it were"
+りゃあ(ryaa)                 colloquial contraction of "ireba" meaning "if" or "if it were"
+いつもながら(itsumo nagara)  as always; as ever
+ながら(nagara)               while
+立ち去る(tachisaru)          to leave
+よそ者(yosomono)             stranger; outsider
+よそ(yoso)                   another place; somewhere else
+いるべき(irubeki)            should be
+道(michi)                    the way; the road
+道々(michimichi)             along the way; along the road
+空ける(akeru)                to become empty (hollow)
+空いてる(aiteru)             to be vacant; to be available
+空く(suku)                   to get empty; to be hungry
+空いて(suite)                empty; hungry
+旅(tabi)                     journey
+旅の方(tabi no kata)         traveler
+旦那様(dannasama)            master (of a house, shop, etc.)
+旦那(danna)                  master (of a house, shop, etc.); husband; sir; boss
+奥様(okusama)                wife; married lady; madam
+お金(okane)                  money
+金(kane)                     money
+金(kin)                      gold
+続ける(tsuzukeru)            to continue
+続く(tsuzuku)                to continue
+思う(omou)                   to think
+思える(omoeru)               to seem; to appear likely
+思ってる(omotteru)           to be thinking
+思っている(omotteiru)        to be thinking
+と思う(to omou)              to think that
+って思う(tte omou)           to think that
+だと思う(da to omou)         to think that (something) is
+全滅(zenmetsu)               annihilation
+のに(noni)                   despite; even though
+とでも(todemo)               you think?; as if; maybe (expressing doubt, irony or disbelief)
+倒す(taosu)                  to defeat; to bring down; to knock down
+同志(doushi)                 comrade; brother
+やあ(yaa)                    yo!; hello there!; hi!
+いつか(itsuka)               someday
+他(hoka)                     other; another person/thing; anything else
+他ない(hoka nai)             nothing other than; nothing but; only
+他(ta)                       other
+他の(hoka no)                another; other
+他に(hoka ni)                other than; else; in addition; besides
+他にいない(hoka ni inai)     there is no one else
+触る(sawaru)                 to touch; to feel; to approach
+親切(shinsetsu)              kindness; kind; considerate; friendly
+けど(kedo)                   but; however; although; because
+けれど(keredo)               but; however; although (polite language: more formal than "kedo")
+けれども(keredomo)           but; however; although (polite language: more formal than "keredo")
+ついに(tsuini)               finally; in the end; at last
+遂に(tsuini)                 finally; in the end; at last
+ように(youni)                like; so that; be sure to; I hope
+見つかる(mitsukaru)          to be found; to be discovered
+反乱軍(hanran gun)           rebel army
+反乱(hanran)                 rebellion
+違う(chigau)                 to differ; to be different; to disagree
+違い(chigai)                 difference; distinction
+大違い(oo chigai)            great difference
+保証(hoshou)                 guarantee
+あきらめる(akirameru)        to give up; to accept
+諦める(akirameru)            to give up; to accept
+俺達(oretachi)               we; us
+難しい(muzukashii)           difficult
+それほど(sorehodo)           to that degree; to that extent; that much
+番(ban)                      number; turn
+出番(deban)                  one's turn; one's shift
+どうやら(douyara)            apparently; seemingly
+よろしい(yoroshii)           good; OK; all right; fine
+開ける(akeru)                to open
+開ける(hirakeru)             to open
+門(mon)                      gate
+とこ(toko)                   location; place; thing; looks like
+ところ(tokoro)               location; place; thing; aspect; characteristic
+どころ(dokoro)               location; place; thing; aspect; characteristic
+所(tokoro)                   location; place; thing; aspect; characteristic
+所(tokoro)                   ... just happened now; just now; to be about to
+ところだ(tokoro da)          ... just happened now; just now; to be about to
+ところだった(tokoro datta)   was about to; was nearly; was starting to
+居所(itokoro)                whereabouts; address; place of temporary residence
+居所(idokoro)                whereabouts; address; place of temporary residence
+家族(kazoku)                 family
+取り戻す(torimodosu)         to take back
+戻す(modosu)                 to put back; to return; to give back; to vomit
+兄弟(kyoudai)                brother(s); sibling(s)
+何としても(nantoshitemo)     no matter what it takes
+姉妹(shimai)                 sister(s)
+言葉(kotoba)                 word; phrase; speech; language
+扉(tobira)                   door
+手(te)                       hand; way; option
+手にする(te ni suru)         to take; to own; to hold in one's hand
+手にある(te ni aru)          to be in someone's hand
+入れる(ireru)                to put in; to insert
+入る(hairu)                  to come in; to go in
+入って(haite)                enter; come in
+入れられる(irerareru)        can be inserted
+中(naka)                     inside
+中(chuu)                     in; within; medium (size)
+中(juu)                      in; within; medium (size)
+今度(kondo)                  next time; this time
+また今度(matakondo)          another time; some other time
+のように(no youni)           like ...
+のよう(no you)               like ...
+死体(shitai)                 cadaver; body; corpse
+うちに(uchini)               before; while there is still time
+近いうちに(chikai uchini)    soon; shortly; before long
+今のうち(ima no uchi)        now (while there is still time)
+そのうち(sono uchi)          eventually; someday
+そのうちに(sono uchini)      eventually; someday
+うちで(uchide)               at our place
+恐ろしい(osoroshii)          terrifying; scary; terrible
+息子(musuko)                 (my) son
+姉貴(aneki)                  elder sister; older female friend
+兄貴(aniki)                  elder brother; one's elder
+仕事(shigoto)                work
+仕事中(shigotochuu)          at work; in the midst of work
+仕事を怠ける(shigoto o namakeru)  to slack off at work
+只(tada)                     ordinary; only; just; free of charge
+目に遭う(me ni au)           to experience (something unpleasant); to suffer
+目にあう(me ni au)           to experience (something unpleasant); to suffer
+目にあわせる(me ni awaseru)  to make someone experience (something unpleasant)
+痛い目に遭う(itai me ni au)  to go through a bitter experience; to feel pain
+吸血鬼(kyuuketsuki)          vampire
+首長(shuchou)                jarl; head of an organization; sheikh; emir
+場所(basho)                  place
+場(ba)                       place; spot; space
+その場(sono ba)              right there; that spot
+あるべき場所(aru beki basho)  place where something should be; where it belongs
+大学(daigaku)                university; college
+時間(jikan)                  time
+無駄にする(muda ni suru)     to waste; to not make good use of
+無駄になる(muda ni naru)     to come to nothing; to be in vain; to lead nowhere
+時間の無駄(jikan no muda)    waste of time
+必要(hitsuyou)               necessary; need
+不必要(fuhitsuyou)           unnecessary; needless
+必要としている(hitsuyou toshiteiru)  needs; is in need of
+としている(toshiteiru)       to regard/treat something as; to maintain something as
+戦争(sensou)                 war
+帝国(teikoku)                empire
+帝国軍(teikoku gun)          legion army; army of the empire
+帝国人(teikoku jin)          imperial
+国(koku)                     country; state; region
+国(kuni)                     country; state; region
+軍(gun)                      army
+てもいい(te mo ii)           it's ok if; I don't care if; indicates permission or compromise
+でもいい(de mo ii)           it's ok if; I don't care if; indicates permission or compromise
+なくてもいい(nakute mo ii)   you don't have to; it's not necessary to
+自分(jibun)                  myself; yourself; himself; herself
+びいき(biiki)                liking something; -phile; being partial to something
+贔屓(biiki)                  liking something; -phile; being partial to something
+贔屓(hiiki)                  favor; patronage; favoritism
+ひいき(hiiki)                favor; patronage; favoritism
+彼女(kanojo)                 she; girlfriend
+少女(shoujo)                 girl
+質問(shitsumon)              question
+参った(ma itta)              I give up; I'm beaten; came; went
+え(e)                        eh?; what?; oh?
+連中(renchuu)                guys; bunch of people
+コソコソ(kosokoso)           sneaking
+魔法(mahou)                  magic
+武器(buki)                   weapon
+おくれ(okure)                please do
+心配(shinpai)                worry
+危険(kiken)                  danger
+いいえ(iie)                  no; you're welcome; don't mention it
+いえ(ie)                     no; you're welcome; don't mention it
+やったもの(yatta mono)       done-thing
+もう一丁(mou itchou)         once more; one more try
+準備ができた(junbi ga dekita)  to be ready; preparation is complete
+準備はできた(junbi wa dekita)  to be ready; preparation is complete
+どうやって(dou yatte)        how; in what way
+鉱山(kouzan)                 mine
+ので(node)                   because of; the reason is
+友(tomo)                     friend
+仲間(nakama)                 ally; comrade; fellow
+仲間ができた(nakama ga dekita)  found an ally; made a friend
+最後(saigo)                  last; final
+最後に(saigo ni)             lastly; in the end; finally
+最後の(saigo no)             the last
+それから(sorekara)           after that; and then
+間違い(machigai)             mistake
+間違う(machigau)             to be mistaken
+以上(ijou)                   above; over; more than; end
+てある(te aru)               to have been done; to have been done and remain in that state
+である(de aru)               to have been done; to have been done and remain in that state
+衛兵(eihei)                  guard
+皇帝(koutei)                 emperor
+兵士(heishi)                 soldier
+万歳(banzai)                 hail; hooray; long live
+だが(da ga)                  but; however; although
+感謝(kansha)                 thanks
+感謝する(kansha suru)        thank you; to be thankful; to be grateful; to appreciate
+神々(kamigami)               gods
+しか(shika)                  except
+しかない(shika nai)          only; nothing but; not ... except ...
+しかいない(shika inai)       only; there is no one else; not ... except ...
+心(kokoro)                   heart; mind
+馬鹿(baka)                   idiot; stupid; absurd
+バカ(baka)                   idiot; stupid; absurd
+馬鹿な(bakana)               stupid; absurd
+馬鹿げる(bakageru)           to be foolish; to be stupid; to be ridiculous
+馬鹿げた(bakageta)           absurd; foolish
+馬鹿にする(baka ni suru)     to make fun of; to look down on
+バカにする(baka ni suru)     to make fun of; to look down on
+盗賊(touzoku)                thief
+閉める(shimeru)              to close
+相手(aite)                   opponent; partner
+相手をする(aite o suru)      to keep company; to entertain
+強い(tsuyoi)                 strong
+強さ(tsuyosa)                strength; power
+そんなに(sonnani)            that much
+意味(imi)                    meaning; sense
+無意味(muimi)                meaningless; nonsense; no meaning
+という意味(to iu imi)        meaning; to mean; to mean to say
+十分(juubun)                 enough; sufficient; plenty
+存在(sonzai)                 existence; presence; being; thing; something; someone
+残念ながら(zannen nagara)    regrettably; unfortunately
+常に(tsuneni)                always
+常(tsune)                    usual state of things
+町(machi)                    village; town
+街(machi)                    village; town
+閉じる(tojiru)               to lock/close it
+報酬(houshuu)                reward; payment
+魔術師達(majutsu shi tachi)  mages; masters of magic
+魔術師(majutsu shi)          mage; master of magic
+魔術(majutsu)                magic; sorcery
+術(jutsu)                    art; technique; skill; means; way; trick; magic; sorcery
+師達(shi tachi)              teachers; masters; mentors
+師(shi)                      teacher; master; mentor
+良くぞ来た(yoku zo kita)     well done for coming; glad you came!
+攻撃(kougeki)                attack
+名誉(meiyo)                  honor; glory; fame
+色々(iro iro)                various; all sorts of
+たりする(tari suru)          used when listing actions or verbs
+だりする(dari suru)          used when listing actions or verbs
+方法(houhou)                 method; way
+こそ(koso)                   precisely; in particular; definitely
+てこそ(te koso)              it's precisely by (doing); it's especially by (doing)
+それでこそ(soredekoso)       that's precisely; just what you'd expect from; that's what I'm talking about
+だからこそ(dakarakoso)       this is exactly why
+理由(riyuu)                  reason
+最近(saikin)                 recently
+聖堂(seidou)                 temple; church; shrine
+全部(zenbu)                  all; entire; whole; altogether
+全(zen)                      all; entire; whole; complete
+最初(saisho)                 first; beginning
+関係(kankei)                 relation; connection
+関係ない(kankeinai)          unconcerned; unrelated
+どのみち(donomichi)          either way
+座る(suwaru)                 to sit
+夢(yume)                     dream
+ほど(hodo)                   how much of something; degree; approximately
+程(hodo)                     how much of something; degree; approximately
+約束(yakusoku)               promise
+最高(saikou)                 best; nice
+重要(juuyou)                 important
+丈夫(joubu)                  healthy; durable
+大丈夫(daijoubu)             good; healthy
+名前(namae)                  name
+面倒(mendou)                 trouble; care
+起こす(okosu)                to raise; to wake up; to start
+面倒を見る(mendou o miru)    to care for someone; to look after someone
+面倒見る(mendou miru)        to care for someone; to look after someone
+自由(jiyuu)                  free; freedom
+自由の身(jiyuu no mi)        freedom; free man; free woman
+身(mi)                       one's body; one's person; oneself
+価値がある(kachi ga aru)     worth it
+価値はある(kachi wa aru)     worth it
+価値のある(kachi no aru)     worth it; valuable
+価値(kachi)                  value; worth
+無価値(mukachi)              worthless
+勝ち目(kachime)              chance (of success); odds
+だけの価値がある(dake no kachi ga aru)  it's worth it; has enough value to be worth it
+だけの価値(dake no kachi)    enough value
+だけの(dake no)              enough ... to
+二人(futari)                 two people
+2人(futari)                  two people
+二人とも(futaritomo)         both (people); the two of them
+戦士(senshi)                 warrior; soldier
+それでも(soredemo)           you call that; and yet; even though; despite that
+興味(kyoumi)                 interested (in something)
+興味深い(kyoumibukai)        interesting
+簡単(kantan)                 easy
+呪文(jumon)                  spell
+呪文で来い(jumon de koi)     come with a spell; come at me with a spell
+理解(rikai)                  understanding
+理解する(rikai suru)         to understand
+理解いただけた(rikai itadaketa)  was able to understand
+お互い(otagai)               each other; one another
+互い(tagai)                  each other; mutual
+すら(sura)                   even
+やっていける(yatteikeru)     to be able to carry on; to be able to make a living
+やっていく(yatteiku)         to carry on; to manage to; to make a living
+乾杯(kanpai)                 cheers; drink (in celebration)
+次(tsugi)                    next
+頑張る(ganbaru)              to persevere; to hang on; to do one's best
+始める(hajimeru)             to start; to begin
+初めて(hajimete)             for the first time
+思い始める(omoi hajimeru)    to begin to think
+1杯(ippai)                   full; a lot; one cup; one bow
+一杯(ippai)                  full; a lot; one cup; one bow
+いっぱい(ippai)              full; a lot; one cup; one bow
+いっぱいいっぱい(ippai ippai)  to the limit; one cup after another
+いっぱいにする(ippai ni suru)  to fill
+あまり(amari)                too much; too; much; very
+あまりにも(amarinimo)        too much; excessive; too
+確か(tashika)                sure; certain
+確かめる(tashikameru)        to make sure; to check
+頭がいい(atama ga ii)        smart
+頭のいい(atama no ii)        smart
+歓迎(kangei)                 welcome
+歓迎する(kangei suru)        to welcome
+歓迎される(kangei sareru)    to be welcome
+大歓迎(dai kangei)           big welcome; welcoming greatly
+失せろ(usero)                get out of my sight!
+失せる(useru)                to disappear; to vanish; to fade away; to go
+いつでも(itsudemo)           always; (at) any time
+旅人(tabibito)               traveler
+旅の人(tabi no hito)         traveler
+用心する(youjin suru)        to be careful; to be cautious; to be safe
+世界(sekai)                  the world
+安全(anzen)                  safe
+外(soto)                     outside; exterior
+しかし(shikashi)             however; but
+とは言え(to wa ie)           though; although
+とはいえ(to wa ie)           though; although
+とは言えない(to wa ienai)    it cannot be said that
+とはいえない(to wa ienai)    it cannot be said that
+とは言えぬ(to wa ienu)       it cannot be said that
+とは言えません(to wa iemasen) it cannot be said that
+鍛冶(kaji)                   blacksmith; smithing
+鍛冶屋(kajiya)               blacksmith
+鍛冶場(kajiba)               blacksmith's workshop; forge
+熱い(atsui)                  hot (to the touch)
+暑い(atsui)                  hot (to the touch)
+裏切る(uragiru)              to betray
+裏切り者(uragirimono)        traitor; backstabber
+どっち(dotchi)               which one
+阿呆(aho)                    idiot; fool; simpleton
+アホ(aho)                    idiot; fool; simpleton
+要塞(yousai)                 fort; hold
+賢女(kenjo)                  wise woman
+手伝(tetsuda)                help
+手伝う(tetsudau)             to help
+手伝える(tetsudaeru)         to be able to help
+手伝い(tetsudai)             helper; assistant; help; assistance
+取引(torihiki)               deal; transaction; business
+朝(asa)                      morning
+研究(kenkyuu)                research; studies
+とするか(to suru ka)         shall I?; I suppose I will
+とする(to suru)              to proceed to; to intend to; to change into; to regard as
+確かなものとした(tashika na mono toshita)  made certain; made secure
+ごめんなさい(gomennasai)     I'm sorry; excuse me; my apologies
+ごめん(gomen)                apologies; not wanting; objecting
+ゴメン(gomen)                apologies; not wanting; objecting
+はごめん(wa gomen)           not wanting; objecting
+幸運を祈る(kou un o inoru)   good luck
+幸運(kou un)                 good luck
+運(un)                       luck
+祈る(inoru)                  to pray
+祈り(inori)                  prayer
+絶対(zettai)                 absolutely; never
+吟遊詩人(ginyuu shijin)      bard
+詩人(shijin)                 poet
+人達(hitotachi)              people
+全員(zeiin)                  everyone; all members
+汚らわしい(kegarawashii)     dirty; filthy; unfair
+汚らわしき(kegarawashiki)    dirty; filthy; unfair (literary or old-fashioned form of "kegarawashii")
+汚れる(kegareru)             to be stained; to be corrupted; to be violated
+汚れ(kegare)                 filth; uncleanness; disgrace; shame
+汚す(kegasu)                 to make dirty; to disgrace; to defile
+惨め(mijime)                 miserable; pathetic; unhappy; sad
+みじめ(mijime)               miserable; pathetic; unhappy; sad
+人間(ningen)                 human
+人生(jinsei)                 life (of a human)
+同胞(douhou)                 companion; brother
+同胞団(douhoudan)            brotherhood
+団(dan)                      group; body; party; company
+もたらす(motarasu)           to bring (news, knowledge); to introduce; to cause
+引き裂く(hikisaku)           to tear; to rip
+割く(saku)                   to tear; to rip up; to spare (time, money)
+部屋(heya)                   room
+要る(iru)                    to be needed; to be necessary; to need
+いる(iru)                    to be needed; to be necessary; to need
+いらない(iranai)             don't need
+時代(jidai)                  period; era; age
+定命の者(joumyou no mono)    mortal
+定命(joumyou)                one's predestined length of life; destiny; fate; mortal
+情報(jouhou)                 information
+始末(shimatsu)               end; deal with
+秘密(himitsu)                secret
+いいか(iika)                 listen!; you see; mind you; remember
+ここだけの(koko dake no)     between you and me
+二人だけの(futari dake no)   between you and me
+洞窟(doukutsu)               cave
+手助け(tedasuke)             (a) help; assistance
+喜んで(yorokonde)            gladly, with pleasure
+喜ぶ(yorokobu)               to be delighted; to be glad
+喜び(yorokobi)               joy; pleasure
+見失う(miushinau)            to lose sight of something
+自身(jishin)                 (one's) self
+自分自身(jibun jishin)       oneself; myself
+持てる(moteru)               to be able to possess; to be well liked; to be popular
+導く(michibiku)              to guide; to lead; to bring
+導き(michibiki)              guidance
+の導きを(no michibiki o)     (may you receive) the guidance of
+のお導きを(no o michibiki o)  (may you receive) the guidance of
+導き手(michibiki te)         guide; leader; guiding hand
+我が家(wagaya)               one's house; one's family
+我が(waga)                   my
+運命(unmei)                  fate
+おうとしている(ou to shiteiru)  to try
+おうとしてる(ou to shiteru)  to try
+殺そうとしてる(korosou to shiteru)  to try to kill
+持たせようとしている(motaseyou to shiteiru)  to try to let someone have; to try to have someone hold
+しようとしている(shiyou to shiteiru)  to try to do
+しようとしてる(shiyou to shiteru)  to try to do
+させようとしている(saseyou to shiteiru)  to try to make someone do; to try to allow someone to do
+終えようとしている(oeyou to shiteiru)  to try to end
+期待(kitai)                  expectation; anticipation; promising
+期待できそう(kitai deki sou) looks promising
+お礼(orei)                   thanks; reward
+礼(rei)                      thanks; reward
+礼をする(rei o suru)         to thank; to reward
+すぐに(suguni)               immediately; directly
+直ぐに(suguni)               immediately; directly
+すぐにでも(sugunidemo)       immediately; directly
+すぐ(sugu)                   immediately; directly
+もうすぐ(mousugu)            soon; shortly
+暖かい(atatakai)             warm
+温かい(atatakai)             warm
+温める(atatameru)            to warm up
+まま(mama)                   as (it is); remaining (in a state); keeping (the same)
+ままで(mamade)               unchanged; intact
+このまま(kono mama)          just like this; as is; at this rate
+そのまま(sono mama)          just like that; as is; at this rate
+聖域(seiiki)                 sanctuary
+二度(nido)                   twice; again
+2度(nido)                    twice; again
+二度と(nidoto)               never again
+出ていく(deteiku)            to get out and away; to leave
+そこまで(soko made)          that far; that much; that's enough
+従う(shitagau)               to obey; to yield; to submit
+従って(shitagatte)           therefore; consequently; accordingly
+に従って(ni shitagatte)      in accordance with; according to; as X, then Y
+従える(shitagaeru)           to be accompanied by; to conquer; to subjugate
+負ける(makeru)               to lose; to be defeated; to reduce the price
+まける(makeru)               to lose; to be defeated; to reduce the price
+負け(make)                   loss; defeat
+止まる(tomaru)               to stop (moving)
+止める(tomeru)               to stop; to turn off
+止められる(tomerareru)       to be able to stop; to be stopped
+止め(tome)                   stop
+命令(meirei)                 order; command
+命(mei)                      order; command
+入口(iriguchi)               entrance
+以外(igai)                   except for
+以外の何者でもない(igai no nanimono demo nai)  nothing but
+計画(keikaku)                plan
+やるか、脱けるか(yaruka nukeruka) are you in or out
+くだらない(kudaranai)        worthless; stupid; foolish; trivial; insignificant
+下らねえ(kudarane)           worthless; stupid; foolish; trivial; insignificant
+下らん(kudaran)              worthless; stupid; foolish; trivial; insignificant
+先導(sendou)                 leading the way; guidance; leadership
+先導する(sendou suru)        to lead the way; to guide; to lead
+実力(jitsuryoku)             real ability
+巻き込む(makikomu)           to get involved
+探す(sagasu)                 to search for
+捜す(sagasu)                 to search for
+探る(saguru)                 to search for; to feel around for; to explore; to investigate
+娘(musume)                   daughter; girl
+プレゼント(purezento)        present; gift
+君(kimi)                     you; buddy; pal
+それとも(soretomo)           or; or else
+ウェアウルフ(u e a urufu)    werewolf
+戦闘(sentou)                 battle
+戦闘準備(sentou junbi)       prepare for battle
+降ろす(orosu)                to take down (physically)
+どうでもいい(doudemoii)      I don't care; it doesn't matter
+歌(uta)                      song
+歌う(utau)                   to sing
+唄う(utau)                   to sing
+将軍(shougun)                general
+用意(youi)                   preparation
+用意できる(youi dekiru)      to be ready
+用意ができる(youi ga dekiru) to be ready
+用意はできる(youi wa dekiru) to be ready
+状況(joukyou)                situation; current state
+状況下(joukyouka)            under ... circumstances; under ... conditions
+執政(shissei)                steward; government official
+といい(to ii)                one should; it would be good if; I hope
+大変(taihen)                 very; terribly; serious; difficult
+大変結構(taihen kekko)       very well
+山賊(sanzoku)                bandit
+最低(saitei)                 lowest; least; disgusting
+次第(shidai)                 depends on; as soon as
+夜母(yobo)                   night mother
+愛しい(itoshii)              dear; lovely; darling
+支払い(shiharai)             payment
+支払う(shiharau)             to pay
+払う(harau)                  to pay
+宿屋(yadoya)                 inn
+宿(yado)                     hotel; house; home
+宿る(yadoru)                 to dwell (in); to exist (within); to stay (at)
+どっちにせよ(dotchiniseyo)   either way; in any case
+上級王(joukyuu ou)           high king
+上級(joukyuu)                high
+王(ou)                       king
+少年(shounen)                boy
+味方(mikata)                 ally; friend
+行動(koudou)                 action; to act
+司祭(shisai)                 priest
+隠す(kakusu)                 to hide; to conceal
+隠れる(kakureru)             to hide (oneself); to take cover
+たって(tatte)                even if; even; even though; although one might say
+だって(datte)                even if; even; even though; although one might say
+治癒(chiyu)                  healing
+集中(shuuchuu)               focus; concentration
+謝る(ayamaru)                to apologize
+今すぐ(imasugu)              right now
+暗記(anki)                   memorization
+信用(shinyou)                trust
+説明(setsumei)               explanation; description
+栄光(eikou)                  glory
+目的(mokuteki)               intention; purpose; goal
+上出来(joudeki)              good work
+出来る(dekiru)               to be able to do; to be possible
+なんか(nanka)                things like; such as
+想像(souzou)                 imagination; supposition; guess
+任務(ninmu)                  mission; duty; task
+商売(shoubai)                business; trade; commerce
+商売女(shoubai onna)         woman who works in an adult entertainment business
+だらけ(darake)               full of ...
+報告(houkoku)                report
+報告書(houkoku sho)          (written) report
+古い(furui)                  old
+古き(furuki)                 old; olden
+古(ko)                       old
+どうだい(doudai)             how is; how about; how's it going?
+塔(tou)                      tower
+気分(kibun)                  feeling; mood
+後で(atode)                  later; after
+後でも(atodemo)              even after
+後(go)                       after
+後(ato)                      after
+後(nochi)                    later; afterwards; future; after one's death
+後から(atokara)              later; after
+祝福(shukufuku)              blessing; celebration
+ありますように(arimasuyouni) may it be so
+あらん事を(arankotoo)        may it be so
+機会(kikai)                  opportunity; chance; occasion
+当然(touzen)                 of course; obviously
+毎日(mainichi)               every day
+手紙(tegami)                 letter
+触れる(fureru)               to touch; to infringe
+手を触れる(te o fureru)      to touch; to touch with one's hand
+訓練(kunren)                 training
+故郷(kokyou)                 hometown; home; birthplace; native place
+故郷(furusato)               hometown; home; birthplace; native place
+ふるさと(furusato)           hometown; home; birthplace; native place
+儀式(gishiki)                ritual
+信頼(shinrai)                trust
+注意する(chuui suru)         to be careful; to pay attention
+注意(chuui)                  attention; pay more attention; be careful
+正直(shoujiki)               honest; honestly
+よければ(yokereba)           if it is good
+良ければ(yokereba)           if it is good
+もう一度(mou ichido)         once more; again
+一度(ichido)                 once; one time
+1度(ichido)                  once; one time
+一(ichi)                     one
+1(ichi)                      one
+1(hito)                      one
+一(hito)                     one
+全然(zenzen)                 (not) at all
+無事(buji)                   safe; good health
+小僧(kozou)                  youngster; boy; kid; brat
+気持ち(kimochi)              feeling; sensation; mood
+単純(tanjun)                 simple; naive
+なかなか(nakanaka)           quite; excellent; wonderful
+なかなかでしょう(nakanaka deshou)  I'm pretty good, aren't I?
+なかなかやるだろ(nakanaka yaru daro)  I'm pretty good, aren't I?
+破壊(hakai)                  destruction
+平和(heiwa)                  peace
+共に(tomoni)                 both; together with; same
+冗談(joudan)                 joke
+実際(jissai)                 in reality, fact, actuality
+実際的(jissaiteki)           practical; realistic; pragmatic
+実際の所(jissai no tokoro)   in fact; actually
+実際のところ(jissai no tokoro) in fact; actually
+不可能(fukanou)              impossible
+どうしたものか(doushitamonoka) what is to be done?; what should I do?
+がね(ga ne)                  though; honestly; I dare say
+族長(zokuchou)               chief
+もう一人(mou hitori)         another (person); one more (person)
+授ける(sazukeru)             to grant
+授かる(sazukaru)             to be granted
+話しかける(hanashi kakeru)   to address (someone); to begin to talk
+話しかけようとしてる(hanashi kakeyou to shiteru)  to try to talk
+勝利(shouri)                 victory
+呼ぶ(yobu)                   to call
+呼べる(yoberu)               to be able to call; can call; could call
+呼ばれている(yobareteiru)    to be called
+きっと(kitto)                surely; most likely
+立派(rippa)                  fine; honest; outstanding
+あなたなり(anata nari)       (in) your own way
+鉱山労働者(kouzanroudousha)  miner
+鉱山労働(kouzanroudou)       mining
+労働者(roudousha)            laborer; worker
+労働(roudou)                 labor
+伝説(densetsu)               legend
+完璧(kanpeki)                perfect
+胸(mune)                     chest
+友人(yuujin)                 friend
+なかなかいない(nakanaka inai)  is rare; not easily found; rarely exist
+なかなかいません(nakanaka imasen)  is rare; not easily found; rarely exist
+冒険者(boukensha)            adventurer
+冒険(bouken)                 adventure
+様子(yousu)                  state (of affairs); appearance; sign
+ハチミツ酒醸造所(hachimitsu shu jouzousho) mead brewery
+ハチミツ酒(hachimitsushu)    mead; honey wine
+ハチミツ(hachimitsu)         honey
+蜂蜜(hachimitsu)             honey
+醸造所(jouzousho)            brewery
+醸造(jouzou)                 brewing
+誰でも(daredemo)             anyone
+今回(konkai)                 this time
+となる(tonaru)               to become; to be
+上手(jouzu)                  skillful
+のが上手(no ga jouzu)        to be good at
+責任(sekinin)                responsibility
+責任者(sekininsha)           person in charge; responsible party; manager
+それぞれ(sorezore)           each; respectively
+偉大(idai)                   great; grand; magnificent
+偉大な(idaina)               great; grand; magnificent
+偉大なる(idainaru)           great; grand; magnificent
+の名において(no na ni oite)  in the name of
+において(ni oite)            in; on; at (a time or place)
+おかしい(okashii)            weird; wrong; funny
+おかしくなる(okashikunaru)   to lose one's mind; to be madness; to become strange; to go wrong; to become funny
+大都市(daitoshi)             large city; metropolis
+金貨(kinka)                  gold coins
+廃墟(haikyo)                 ruin
+都市(toshi)                  city; town
+厄介(yakkai)                 trouble
+厄介事(yakkaigoto)           troublesome matter; burden; chore
+種(tane)                     seed; progeny; offspring; cause; source; origin
+種(shu)                      kind; sort; type; class
+光栄(kou ei)                 honor; privilege
+指輪(yubiwa)                 ring
+忌々しい(imaimashii)         annoying
+いまいましい(imaimashii)     annoying
+以前(izen)                   previously; before; in the past
+より以前(yori izen)          before; prior to
+美食家(bishokuka)            gourmet
+ございます(gozaimasu)        to be; to exist (polite language)
+御座います(gozaimasu)        to be; to exist (polite language)
+てございます(te gozaimasu)   is; to be doing; did; (have) done (polite language)
+でございます(de gozaimasu)   is; to be doing; did; (have) done (polite language)
+敵(teki)                     enemy
+敵(kataki)                   rival; opponent; revenge
+禁止(kinshi)                 ban; prohibition; inhibition
+禁じる(kinjiru)              to forbid; to ban; to prohibit
+目(me)                       eye; ordinal number suffix (example: second, third)
+目にする(me ni suru)         to see; to witness
+お目(ome)                    eye
+目を離す(me o hanasu)        to take one's eyes off
+離す(hanasu)                 to separate; to part; to divide
+ミミズ(mimizu)               worm; earthworm
+鍵(kagi)                     key; lock
+母親(hahaoya)                mother
+母(haha)                     mother
+侵入(shinnyuu)               intrusion; invasion; trespass
+侵入者(shinnyuusha)          intruder
+侵入できる(shinnyuu dekiru)  to manage to break in; to be able to intrude
+よくもまあ(yokumoma)         how dare you; how could you
+よくも(yokumo)               how dare you; how could you
+市民(shimin)                 citizen
+求める(motomeru)             to want; to request; to seek
+一日(ichinichi)              one day; all day (long)
+1日(ichinichi)               one day; all day (long)
+日(nichi)                    day
+これだけの(kore dake no)     this much; this kind of
+それだけの(sore dake no)     that much; that kind of
+それだけのこと(sore dake no koto)  that's all; there is nothing else; only that much
+追い出す(oidasu)             to expel; to drive out
+感じ(kanji)                  feeling
+感じる(kanjiru)              to feel; to sense; to experience
+感じがする(kanji ga suru)    to have a feeling (that); to have a sensation (that)
+どんな感じ(donna kanji)      how is it; what's it like; what kind of feeling; what's your impression
+こんな感じ(konna kanji)      like this; feels like this; seems this way; I have this impression
+そんな感じ(sonna kanji)      like that; feels like that; seems that way; I have that impression
+恩を感じる(on o kanjiru)     to feel grateful; to feel indebted
+どんな感じの人だった(donna kanji no hito datta)  what were they like
+長い(nagai)                  long
+長き(nagaki)                 long distance; long time
+苦しい(kurushii)             pain
+苦しみ(kurushimi)            pain; anguish; suffering
+苦しむ(kurushimu)            to suffer
+理解に苦しむ(rikai ni kurushimu)  to be unable to understand
+怒る(okoru)                  to be angry
+怒らせる(okoraseru)          to make someone angry
+我慢(gaman)                  patience
+坊や(bouya)                  boy; son; child
+何度(nando)                  how many times
+何度も(nandomo)              many times over
+言った通り(itta toori)       as I said
+学者(gakusha)                scholar; academic; scientist
+忠誠(chuusei)                loyalty
+忠誠心(chuusei shin)         loyalty; faithfulness
+与える(ataeru)               to give (to someone of lower status)
+崇拝(suuhai)                 worship
+知っての通り(shitte no toori)  as you know; as we know
+解放(kaihou)                 release (someone)
+辞典(jiten)                  dictionary; lexicon
+従士(juushi)                 thane
+王冠(oukan)                  crown
+聞いて(kiite)                (please) listen!; (please) ask!; te-form of "kiku"
+覚悟する(kakugo suru)        to prepare oneself
+覚悟をする(kakugo o suru)    to prepare oneself
+覚悟はいい(kakugo wa ii)     to be prepared; to be ready
+覚悟はある(kakugo wa aru)    to be prepared; to be ready
+覚悟はできる(kakugo wa dekiru)  to be prepared; to be ready
+覚悟はできてる(kakugo wa dekiteru)  to be prepared; to be ready
+誓い(chikai)                 oath
+誓う(chikau)                 to swear; to vow; to take an oath
+誓って(chikatte)             surely; upon my word; swearing on
+過去(kako)                   past
+過去の物(kako no mono)       thing of the past
+今や(imaya)                  now (in contrast to the past); by now; now at last
+礼を言う(rei o iu)           thanks; to say thank you
+どこの誰かは知らん(doko no dareka shiran)  don't know where (you)'re from
+協力(kyouryoku)              cooperation
+協力し合う(kyouryoku shiau)  to cooperate with each other; to work together
+本気(honki)                  seriously; really
+結婚式(kekkonshiki)          wedding
+結婚(kekkon)                 marriage
+ところで(tokorode)           by the way
+仕方ない(shikatanai)         there is no way; it can't be helped
+仕方がない(shikata ga nai)   there is no (other) way
+仕方(shikata)                way; method; means
+役立たず(yakutatazu)         useless
+やらせる(yaraseru)           to allow; to let (someone) do
+巨人(kyojin)                 giant (man)
+来ようが(koyou ga)           whether ... comes or ... comes
+つま先(tsumasaki)            toe(s)
+爪先(tsumasaki)              toe(s)
+見張り兵(miharihei)          sentry; guard; watchman
+見張り(mihari)               watch; guard; sentinel
+見張る(miharu)               to stand watch/guard
+あり得ない(arienai)          impossible; ridiculous; absurd 
+あり得る(arieru)             to be possible; to be likely; to be probable
+ありえる(arieru)             to be possible; to be likely; to be probable
+いやいや(iya iya)            unwillingly; reluctantly; grudgingly
+新鮮(shinsen)                fresh
+逮捕(taiho)                  arrest; capture; arrested
+ても(temo)                   if; even if
+でも(demo)                   if; even if
+なくても(nakutemo)           you don't have to; even without doing; even if not; if not
+じゃなくても(janakutemo)     even if it isn't so; even if not
+今でも(ima demo)             even now; still
+警告(keikoku)                warning
+次回(jikai)                  next time
+クリーン(kuriin)             clean
+そうすれば(sousureba)        if so; in that case
+剣(ken)                      sword
+剣(tsurugi)                  sword
+剣士(kenshi)                 swordsman
+作る(tsukuru)                to make
+付いて(tsuite)               follow me
+ついて(tsuite)               follow me; about; concerning
+就いて(tsuite)               about; concerning
+ついてくる(tsuite kuru)      to follow
+ひざまずく(hizamazuku)       to kneel
+跪く(hizamazuku)             to kneel
+ひざ(hiza)                   knee
+膝(hiza)                     knee
+ウジ虫(ujimushi)             maggot
+蛆虫(ujimushi)               maggot
+虫けら(mushikera)            insect
+虫ケラ(mushikera)            insect
+弓(yumi)                     bow
+試練(shiren)                 test; trial; ordeal
+空耳(soramimi)               mishearing
+耳(mimi)                     ear; to hear
+耳にする(mimi ni suru)       to hear; to hear by accident; to catch (the sound)
+噂(uwasa)                    rumor
+よす(yosu)                   to stop
+よして(yoshite)              stop it
+よしなさい(yoshinasai)       stop it
+爪(tsume)                    claw; nail
+灰色(hai iro)                gray (color)
+色(iro)                      color
+ネズミ(nezumi)               mouse; rat
+反逆者(hangyakusha)          rebel
+反逆(hangyaku)               treason; rebellion
+クマ(kuma)                   bear
+熊(kuma)                     bear
+うっとうしい(uttoushii)      annoying; irritating
+退く(doku)                   to move (out of the way); to step aside; to make way
+囚人(shuujin)                prisoner
+ゆっくり(yukkuri)            slowly; comfortably
+お休み(oyasumi)              holiday; sleep; rest; good night
+休む(yasumu)                 to rest; to be absent; to take a day off
+休める(yasumeru)             to rest; to suspend; to give relief
+一休み(hitoyasumi)           (short) rest; breather; break
+錬金術(renkinjutsu)          alchemy
+いつになったら(itsu ni nattara) when; how soon; how long until
+調子(choushi)                condition; way; manner; tune; pitch; rhythm
+調子はどう(choushi wa dou)   how are things going?; what's up
+一緒に(issho ni)             together
+一緒(issho)                  together; the same
+一緒にやって行ける(issho ni yatteikeru)  to be able to work together
+届く(todoku)                 to be delivered
+届ける(todokeru)             to deliver
+途中(tochuu)                 in the middle of doing ..., while doing ...
+召喚(shoukan)                summon
+調べる(shiraberu)            to examine
+調べたい(shirabetai)         want to examine
+ごらん(goran)                (please) try to; (please) look
+ご覧(goran)                  (please) try to; (please) look
+不思議(fushigi)              weird; puzzling; amazing; surprising
+不思議と(fushigi to)         strangely; the weird thing is
+思議に思う(fushigi ni omou)  to think it's strange; to be puzzled by
+不思議な話(fushigi na hanashi)  strange story; puzzling story
+現象(genshou)                phenomenon
+指揮官(shiki kan)            commander
+指揮(shiki)                  command; direction; supervision
+才能(sainou)                 talent
+じろじろ(jirojiro)           staring; staringly
+恐怖(kyoufu)                 fear
+決して(kesshite)             never
+ものか(monoka)               as if; like hell (male term or language)
+もんか(monka)                as if; like hell (male term or language)
+起こる(okoru)                to happen
+喜ばしい(yorokobashii)       pleasant
+妻(tsuma)                    wife
+人殺し(hitogoroshi)          killer
+料理人(ryourinin)            cook; chef
+料理番(ryouriban)            cook; chef
+料理(ryouri)                 cooking; cuisine; food
+りょうり(ryouri)             cooking; cuisine; food
+疲れた(tsukareta)            tired
+疲れ(tsukare)                tiredness; fatigue
+疲れる(tsukareru)            to be tired; to get tired
+お疲れ様(o tsukare sama)     thank you; good work; see you; goodbye; goodnight
+私なり(watashinari)          (in) my own way
+イヌ(inu)                    dog
+ご主人様(goshujinsama)       master
+主人(shujin)                 owner
+顔(kao)                      face
+新顔(shingao)                new face
+見ない顔(minai kao)          never seen before face
+昔(mukashi)                  long time ago; old times; old
+昔々(mukashi mukashi)        long ago; once upon a time
+まるで(marude)               just like
+工場(koujou)                 factory; mill
+大当たり(oo atari)           great success; being right on the mark (of a prediction)
+自己紹介(jiko shoukai)       self-introduction
+当たる(ataru)                to hit; to touch; to be assigned; to be right; to be equivalent to
+当たり(atari)                hit; success; guess
+あたらせている(ataraseteiru) to make someone take on or handle
+相変わらず(aikawarazu)       as always
+長らく(nagaraku)             long; for a long time
+返事(henji)                  answer; reply; response
+しつこい(shitsukoi)          persistent; insistent; too rich (taste); fatty; heavy; greasy
+王国(oukoku)                 kingdom; monarchy
+の誰か(no dareka)            some of these; one of these; some of us; one of the; someone from; someone in
+言語(gengo)                  language
+まい(mai)                    not; will not; probably isn't; doesn't; musn't
+根(ne)                       root (of a plant)
+質屋(shichiya)               pawnshop (offers loans to people, with items of personal property used as collateral)
+掃除(souji)                  cleaning
+望む(nozomu)                 to desire
+望み(nozomi)                 desire; hope
+上(ue)                       above; on; up
+上(jou)                      above; on; up
+ガキ(gaki)                   brat; kid; little devil
+大切(taisetsu)               important
+大切にする(taisetsu ni suru)  to take good care of; to look after; to cherish; to value
+目の前(me no mae)            before one's eyes
+ケダモノ(kedamono)           beast
+不愉快(fuyukai)              unpleasant
+ブタ(buta)                   pig
+豚(buta)                     pig
+頭(gashira)                  top of ...; head of ...
+頭(atama)                    head
+頭に(atama ni)               "in head"; care about
+頭にくる(atama ni kuru)      makes me angry/annoyed/mad
+しか頭にない(shika atama ni nai)  to only care about; to think about nothing but
+1つ(hitotsu)                 one (thing)
+ひとつ(hitotsu)              one (thing)
+傷つける(kizutsukeru)        to hurt
+傷つく(kizutsuku)            to be wounded; to get injured
+傷つけ合う(kizutsuke au)     to hurt each other
+傷(kizu)                     wound; injury; scratch; flaw; defect
+かすり傷(kasurikizu)         scratch; graze
+としても(toshitemo)          even if; also for
+くなる(kunaru)               to become; to turn; makes one
+近(chika)                    nearby
+近い(chikai)                 near; close
+近く(chikaku)                nearby
+近づく(chikazuku)            to approach; to get close; to get acquainted with
+近寄る(chikayoru)            to approach; to draw near
+近づける(chikazukeru)        to bring near; to let go near
+意見(iken)                   opinion
+意見が合って(iken ga atte)   consensus; (we) agree
+手に入る(te ni hairu)        to take; to enter one's hand
+手に入れる(te ni ireru)      to take; to enter one's hand
+実験(jikken)                 experiment
+実験台(jikkendai)            guinea pig
+大戦(taisen)                 great war; world war
+魂(tamashii)                 soul; spirit
+命(inochi)                   life
+命をかける(inochi o kakeru)  to put one's life on the line; to risk one's life
+満足(manzoku)                to be satisfied/content
+獲物(emono)                  prey
+非常(hijou)                  very
+にとって(ni totte)           for; to
+直接(chokusetsu)             direct; immediate; personal; firsthand
+直接的(chokusetsuteki)       direct
+学ぶ(manabu)                 to learn; to study
+ご加護(gokago)               blessing
+加護 (kago)                  protection
+にかけて(ni kakete)          swearing by (one's word, god, etc)
+有り様(arisama)              state; condition
+八(hachi)                    eight
+8(hachi)                     eight
+九(kyuu)                     nine
+大神(daishin)                divine, god
+見守る(mimamoru)             to watch over
+法(hou)                      law; act; principle; method
+食事(shokuji)                meal
+どちら様(dochirasama)        who; which respected person (are you) (polite language)
+どちらにせよ(dochira niseyo) either way
+どちらにも(dochira ni mo)    either way
+にせよ(niseyo)               either way; even if; no matter what
+何にせよ(nanniseyo)          in any case; at any rate; anyway; because
+地下(chika)                  underground; basement
+動物(doubutsu)               animal
+伝統(dentou)                 tradition
+伝統的(dentouteki)           traditional; customary; conventional
+つまらない(tsumaranai)       boring
+つまんない(tsumannai)        boring
+がっかり(gakkari)            disappointing/-ed
+深呼吸(shinkokyuu)           deep breath
+呼吸(kokyuu)                 breath
+だし(da shi)                 and; and stuff (indicates an incomplete list, connects a noun or na-adj. to the next clause)
+し(shi)                      and; and stuff (indicates an incomplete list, connects a suru verb or i-adj. to the next clause)
+作戦(sakusen)                mission; operation
+飲み物(nomimono)             drink; beverage
+野菜(yasai)                  vegetables
+肉(niku)                     meat; flesh
+骨(hone)                     bone
+風(kaze)                     wind; manner; behavior; cold; influenza
+風(fuu)                      method; manner; appearance; air; tendency
+風邪(kaze)                   common cold; flu; respiratory system illness
+こんな風に(konna fuu ni)     in this way; like this
+こんなふうに(konna fuu ni)   in this way; like this
+どんなふうに(donna fuu ni)   how
+そんな風に(sonna fuu ni)     in that way; like that
+あんな風に(anna fuu ni)      in that way; like that
+天気(tenki)                  weather
+血(chi)                      blood
+うろつく(urotsuku)           to wander around
+例(rei)                      case; example; precedent; habit; custom
+例の(rei no)                 aforementioned; you-know-what
+例の件(rei no ken)           a specific issue; matter in question
+件(ken)                      matter; affair; case
+一件(ikken)                  one matter; one item; one case
+村(mura)                     village
+村々(muramura)               villages
+村人(murabito)               villager
+馬(uma)                      horse
+どこの(dokono)               from where; what kind of; which
+内(uchi)                     within; i; me; we
+内(nai)                      within; inside
+うち(uchi)                   within; i; me; we
+にある(ni aru)               is located in; in; at
+空(sora)                     sky
+炎(honoo)                    flames
+見に(mi ni)                  in order to see
+やっぱり(yappari)            1. I knew it or as expected 2. when changing your mind 3. after all or in the end
+一本(ippon)                  one (thing); one long cylindrical thing
+1本(ippon)                   one (thing); one long cylindrical thing
+緊張(kinchou)                nervous
+緊張感(kinchoukan)           feeling of tension; air of tension; nervousness
+特別(tokubetsu)              special
+酒(sake)                     alcohol
+お酒(osake)                  alcohol; sake
+曲(kyoku)                    song
+一曲(ikkyoku)                song; tune; melody; piece of music
+片づく(katazuku)             to be cleaned up; to be put in order; to be disposed of; to be solved
+片付ける(katazukeru)         to clean up; to take care of; to put in order; to put away; to settle (a matter); to finish
+片が付く(kata ga tsuku)      to settle (a problem); to be disposed of
+安い(yasui)                  cheap
+安く(yasuku)                 cheaply; inexpensively
+やすく(yasuku)               easily; cheaply
+後悔(koukai)                 regret
+後悔する(koukai suru)        to regret; to be sorry
+市場(ichiba)                 market
+っけ(kke)                    remind me; I forgot; was it?; was that what happened?
+信仰(shinkou)                religion; faith; belief; worship
+信仰する(shinkou suru)       to worship; to believe in (a religion)
+の信仰(no shinkou)           the worship of; the religion of
+信仰者(shinkousha)           believer; follower; convert
+信仰心(shinkoushin)          faith; devotion; piety
+努力(doryoku)                effort
+遺跡(iseki)                  ruin
+いかが(ikaga)                how; how about
+いかがかしら(ikaga kashira)  I wonder how it is; what do you think
+いかがでしょう(ikaga deshou)  how about it; what do you think
+かがかな(ikaga na)           how about ... right?; you're interested in ... right?
+成功(seikou)                 success
+預言(yogen)                  vision; prophecy
+説得(settoku)                persuasion
+こいつは驚いた(koitsu wa odoroita)  that was surprising
+特使(tokushi)                Legate
+正しい(tadashii)             correct
+壁(kabe)                     wall
+抵抗(teikou)                 resistance; to resist
+使えない(tsukaenai)          useless
+傭兵(youhei)                 mercenary
+確認(kakunin)                confirmation; verification; validation
+混乱(konran)                 confusion
+勝手(katte)                  one's own convenience
+勝手にしろ(katte ni shiro)   suit yourself; do whatever you want
+やっちまう(yatchimau)        to do (something one regrets)
+来週(raishuu)                next week
+経営(keiei)                  management
+経営者(keieisha)             owner; manager; proprietor
+果物(kudamono)               fruit
+切り落とす(kiriotosu)        to cut off something
+切る(kiru)                   to cut
+助言(jogen)                  advice
+見事(migoto)                 wonderful
+であります(dearimasu)        be; is
+である(dearu)                be; is
+遅い(osoi)                   slow; late
+傲慢(gouman)                 arrogant; proud
+すると(suruto)               then; in that case; when that happens; that
+ずいぶん(zuibun)             very; surprisingly; quite a bit
+ずいぶんと(zuibunto)         very; surprisingly; quite a bit
+随分(zuibun)                 very; surprisingly; quite a bit
+随分と(zuibunto)             very; surprisingly; quite a bit
+遅く(osoku)                  slow; late
+遅れる(okureru)              to be late; to be slow; to fall behind
+遅れ(okure)                  delay; lag; falling behind
+腐る(kusaru)                 to rot; to go bad; to become useless; to be depressed
+腐り(kusari)                 rottenness; decay; corruption
+腐った(kusatta)              rotten
+腐り果てる(kusarihateru)     to be corrupt; to rot
+腐りきる(kusarikiru)         completely rotten
+きる(kiru)                   completely
+みずみずしい(mizumizushii)   juicy (fruit)
+役立(yakuda)                 useful; helpful
+役立つ(yakudatsu)            to be useful; to be helpful
+役に立つ(yakunitatsu)        to be helpful/useful
+役に立てる(yakunitateru)     to put to use; to make good use of; to exploit
+役にも立たない(yakunimotatanai)  completely useless
+役にも立ちやしない(yakunimotachi yashinai)  completely useless
+鎧(yoroi)                    armor
+新たな(aratana)              new
+染める(someru)               to dye; to paint; to color
+手を染める(te o someru)      to get involved (with); to have a hand (in)
+最悪(saiaku)                 worst; horrible
+珍しい(mezurashii)           rare; unusual
+方が珍しい(hou ga mezurashii)  it is more rare to
+世話をする(sewa o suru)      to take care of
+世話(sewa)                   care; look after; help
+獣(kemono)                   beast
+分け前(wakemae)              share; cut; portion
+どういたしまして(douitashimashite) you're welcome; don't mention it
+いたす(itasu)                to do (humble language)
+いたします(itashimasu)       to do (humble polite language)
+混じる(majiru)               to be mixed; to be blended with
+持って来い(mottekoi)         just right; ideal; perfect
+空気(kuuki)                  air
+大事(daiji)                  important; valuable; precious
+大事にする(daiji ni suru)    to take good care of; to care about; to value; to treasure
+大事に扱う(daiji ni atsukau) to take good care of; to handle with care; to treat well
+大事に使う(daiji ni tsukau)  to take good care of; to use carefully
+亡霊(bourei)                 ghost
+どうしても(doushitemo)       by all means; at any cost
+きちんと(kichinto)           properly; correctly; neatly
+吐き気がする(hakike ga suru) to feel nauseous; to feel sick
+のが好き(no ga suki)         to like doing
+一員(ichiin)                 one member; one person
+灯(tomoshibi)                Beacon (light, lamp, torch)
+指(yubi)                     finger
+構う(kamau)                  to mind; to care about; to involve (someone)
+ネコ(neko)                   cat
+猫(neko)                     cat
+出来事(dekigoto)             event; incident; occurrence; happening
+暮らし(kurashi)              way of life
+暮らす(kurasu)               to live; to make a living; to get along
+同じ(onaji)                  same
+同じように(onaji youni)      similar
+失敗(shippai)                failure
+未来(mirai)                  future
+渡す(watasu)                 to hand over
+手渡す(te watasu)            to hand (over); to deliver in person
+お行儀(o gyougi)             manners; good behavior
+お行儀よく(o gyougi yoku)    manners; good behavior
+行儀(gyougi)                 manners; behavior
+行儀よくすると(gyougi yoku suruto)  that (you) would behave
+1人残らず(hitori nokorazu)   every single person
+残らず(nokorazu)             without leaving
+妹(imouto)                   younger sister
+どちらも(dochiramo)          both
+降伏(koufuku)                surrender; submission
+暗い(kurai)                  dark
+部分(bubun)                  section; part; portion
+かわいこちゃん(kawaikochan)  cutie; sweetie
+ちゃん(chan)                 suffix used with girls or small children: conveys fondness or cuteness
+言う事(iu koto)              things to say; things said
+消え失せろ(kieusero)         get lost
+とっとと(tottoto)            quickly; at once
+地図(chizu)                  map
+繰り返す(kurikaesu)          to repeat; to do over again
+船長(senchou)                captain (of a ship)
+あちこち(achikochi)          here and there; various places; all over
+今頃(imagoro)                nowadays
+結果(kekka)                  result; outcome
+用件(youken)                 thing that needs to be done
+宴(utage)                    party; feast; banquet
+ばっかり(bakkari)            just (only); just (a moment ago); approximately; all one can do
+ばかり(bakari)               just (only); just (a moment ago); approximately; all one can do
+てばかり(te bakari)          doing nothing but; always; only doing
+ガラクタ(garakuta)           junk; garbage
+宝物(houmotsu)               treasure; offering; sacrifice
+宝物(takaramono)             treasure
+宝(takara)                   treasure
+女王(joou)                   queen
+奴隷(dorei)                  slave; thrall
+うちの(uchi no)              my/our
+両親(ryoushin)               parents
+なんなら(nan nara)           if you like; if so; if that's the case
+やるべき事(yarubekikoto)     should-do-thing
+やる事(yarukoto)             things to do
+やるべき準備(yarubeki junbi) things to prepare
+引っ込める(hikkomeru)        to retract
+先に(sakini)                 first; ahead; beyond
+先(saki)                     first; ahead; beyond
+さっき(sakki)                a short while ago; a moment ago; just now
+さっきの(sakki no)           the thing from just now
+悪夢(akumu)                  nightmare; bad dream
+盗む(nusumu)                 to steal
+盗み(nusumi)                 stealing; theft
+盗る(toru)                   to steal
+盗みを働く(nusumi o hataraku) to steal
+つもり(tsumori)              intention; plan; purpose; thought; assumption
+泣きつく(nakitsuku)          to cling to ... in tears; to beg ... in tears
+像(zou)                      statue; image
+治療薬(chiryouyaku)          remedy
+治療(chiryou)                treatment; care; remedy
+爺さん(jiisan)               old man; grandfather
+じいさん(jiisan)             old man; grandfather
+爺(jiji)                     old man
+じじ(jiji)                   old man
+言い方(iikata)               way of speaking; language
+薬(kusuri)                   medicine
+中毒(chuudoku)               addiction; addict
+困る(komaru)                 to be in trouble; to be annoyed
+困り(komari)                 trouble
+何かお困り(nanika okomari)   something troubling you?; can I help you with something?
+必ず(kanarazu)               absolutely; always
+知らせる(shiraseru)          to notify; to advise; to inform
+知らせ(shirase)              news; word; tidings; notice; information
+こんなに(konnani)            this much
+てから(te kara)              after doing
+挑戦(chousen)                challenge
+卿(kyou)                     lord; sir (respectful language)
+別に(betsu ni)               not really; a little bit maybe
+別の(betsu no)               another (describes a noun)
+別(betsu)                    different (case, story, matter)
+別々(betsu betsu)            separate; respective; different
+別にいい(betsu ni ii)        it's fine; doesn't matter
+見るべき(mirubeki)           worth seeing; must-see
+鉄(tetsu)                    iron
+鋼鉄(koutetsu)               steel
+夫人(fujin)                  Mrs; madam; wife
+調査(chousa)                 investigation
+勇敢(yuukan)                 brave
+出発(shuppatsu)              departure; leaving
+証拠(shouko)                 evidence; proof
+権利(kenri)                  right; privilege
+喉が渇く(nodo ga kawaku)     to be thirsty
+喉の渇き(nodo no kawaki)     thirst; dry throat
+喉(nodo)                     throat
+渇く(kawaku)                 to be thirsty; to become dry
+渇き(kawaki)                 thirst; dryness
+人参(ninjin)                 carrot
+弱る(yowaru)                 to weaken; to grow weak; to decline; to be troubled
+弱い(yowai)                  weak
+弱そう(yowasou)              weak looking
+弱み(yowami)                 weakness; shortcoming
+奴とは違う(yatsu to wa chigau)   not like him
+じき(jiki)                   soon; immediately
+もうじき(moujiki)            soon; shortly; almost
+賢明(kenmei)                 wise
+どうせ(douse)                anyhow; in any case
+大使(taishi)                 emissary; ambassador
+お邪魔(ojama)                hindrance; intrusion
+捧げる(sasageru)             to devote; to sacrifice
+命を捧げる(inochi o sasageru) devote life; die for
+大使館(taishikan)            embassy
+慎重(shinchou)               careful
+落ちる(ochiru)               to fall; to drop; to go down; to decrease
+したがる(shitagaru)          to wish (to do); to desire; to want; to be ready; to be eager
+たがる(tagaru)               to want to; to (seem) eager to; to be anxious to
+認められた(mitome rareta)    recognized; approved
+認める(mitomeru)             to accept; to admit; to recognize; to approve
+努力は認める(doryoku wa mitomeru)  nice try; to acknowledge someone's effort
+採掘(saikutsu)               mining; digging
+体(karada)                   body
+お腹が空く(onaka ga suku)    to be hungry
+お腹が減る(onaka ga heru)    to be hungry
+お腹(onaka)                  stomach
+空く(suku)                   to get empty; to thin out
+減る(heru)                   to decrease (in fullness, size or number)
+印(shirushi)                 mark; symbol; token; sign
+印をつける(shirushi o tsukeru)  to mark (on a map)
+わりと(warito)               fairly; relatively
+判断(handan)                 judgment; decision; conclusion
+判断力(handanryoku)          judgment
+気になる(ki ni naru)         to be interested in; to worry about; to feel like (doing)
+いい気になる(ii ki ni naru)  to get cocky; to get carried away; to be (too) pleased with oneself
+狼(ookami)                   wolf
+オオカミ(ookami)             wolf
+金持ち(kanemochi)            rich person
+闇(yami)                     dark
+祭壇(saidan)                 altar
+退屈(taikutsu)               boredom
+こういう(kou iu)             this sort of; like this; such
+こう言う(kou iu)             this sort of; like this; such
+そういう(sou iu)             that sort of; like that; such
+そう言う(sou iu)             that sort of; like that; such
+夫と(ottoto)                 with my husband
+夫(otto)                     husband
+取り決める(torikimeru)       to make a deal; to agree; to decide upon
+取り決め(torikime)           deal; agreement; decision
+決める(kimeru)               to decide; to choose
+臆病(okubyou)                cowardice
+臆病者(okubyoumono)          coward
+契約(keiyaku)                contract; deal; agreement
+書類(shorui)                 document; papers
+聖女(seijo)                  holy woman; saint
+子供の面倒(kodomo no mendou) taking care of children
+お祭り(omatsuri)             festival
+祭り(matsuri)                festival
+血祭り(chi matsuri)          killing violently; bloodbath
+血祭りにあげる(chi matsuri ni ageru)  to make it a bloodbath; to give someone hell; to kill viciously
+書(sho)                      book; document; writings; scroll
+空腹(kuufuku)                hungry
+指導(shidou)                 guidance; leadership; instruction
+指導者(shidousha)            leader
+指導力(shidouryoku)          leadership skill; leadership ability
+回復(kaifuku)                recovery; restoration
+小さい(chiisai)              small
+小さな(chiisana)             small; little; tiny
+頃から(koro kara)            from around; from a (un)certain time
+赤ちゃん(akachan)            baby
+赤ん坊(akanbo)               baby; infant
+根源(kongen)                 source; origin
+慈悲(jihi)                   mercy
+慈悲をかける(jihi o kakeru)  to show mercy
+身を捧げる(mi o sasageru)    to devote oneself
+大勢(oozei)                  crowd of people; great number of people
+防具(bougu)                  armor
+対処(taisho)                 dealing with; coping with
+愚か(oroka)                  foolish; stupid; silly
+皆殺し(minagoroshi)          massacre; annihilation; wholesale slaughter
+大胆(daitan)                 bold
+恋に落ちる(koi ni ochiru)    to fall in love
+防御(bougyo)                 defense
+宮廷(kyuutei)                court; imperial/royal court
+探し出す(sagashidasu)        to track down; to locate; to find out
+くらい(kurai)                as much as; about; at least; only
+ぐらい(gurai)                as much as; about; at least; only
+くらいなら(kurainara)        instead of; rather than; used to say one would prefer the alternative that follows
+ぐらいなら(gurainara)        instead of; rather than; used to say one would prefer the alternative that follows
+そのくらい(sonokurai)        about that much; that much
+これくらい(korekurai)        about this much; this much
+どのくらい(donokurai)        about how much
+同じくらい(onajikurai)       approximately the same
+同じぐらい(onajigurai)       approximately the same
+最中(saichuu)                during; in the middle of
+下がる(sagaru)               to move/step back; to come/go down
+記録(kiroku)                 record; document
+記録簿(kirokubo)             record book; logbook
+記録をつける(kiroku o tsukeru)  to keep a record
+消える(kieru)                to disappear; to vanish; to go out (of a fire, light)
+見えない(mienai)             can't see
+洗う(arau)                   to wash
+洗って(aratte)               wash
+例えば(tatoeba)              for example
+たとえ(tatoe)                even if; even though; example
+例える(tatoeru)              to compare (something) to; to liken; to speak figuratively; to use a metaphor
+例えて(tatoete)              for example; by way of an analogy; speaking figuratively
+例えて言えば(tatoete ieba)   to give an example
+焼ける(yakeru)               to burn
+焼く(yaku)                   to burn; to grill; to bake
+焼け落ちる(yake ochiru)      to be burned down
+大した(taishita)             great; significant; important
+処刑(shokei)                 execution
+処刑台(shokeidai)            execution platform; gallows; scaffolding; block
+ご覧になる(goran ni naru)    to look; to try to (respectful language)
+ご覧下さい(gorankudasai)     please take a look
+怪物(kaibutsu)               monster
+席(seki)                     seat
+席につく(seki ni tsuku)      to take a seat
+うまく(umaku)                successfully; skillfully
+うまい(umai)                 good; nice; wonderful
+上手い(umai)                 tasty; skillful
+うまさ(umasa)                skill; talent
+蝶(chou)                     butterfly
+まさに(masani)               exactly; just; precisely; certainly
+襲う(osou)                   to attack
+襲い(osoi)                   attack
+襲われる(osowareru)          to be attacked
+襲ってくる(osotte kuru)      to come to attack; to come and attack
+星霜の書(seisou no sho)      Elder Scroll
+星霜(seisou)                 time; years
+年寄り(toshiyori)            elderly
+年寄りに(toshiyori ni)       to the elderly; to the old person
+希望(kibou)                  hope; wish
+黒檀(kokutan)                ebony; black wood
+黒檀(kokudan)                ebony; black wood
+哀れ(aware)                  sad; pathetic; pity; compassion; helpless
+憐れみ(awaremi)              pity; compassion
+哀れみ(awaremi)              pity; compassion
+心臓(shinzou)                heart
+招待状(shoutaijou)           invitation
+招待(shoutai)                invitation
+新入り(shinyiri)             newcomer; initiate; rookie
+懐(futokoro)                 pocket
+懐具合(futokoro guai)        the state of one's pocket; one's financial situation
+懐が温かい(futokoro ga atatakai)  to have pockets that are full (of money)
+買う(kau)                    to buy
+買い受ける(kai ukeru)        to purchase
+着た者(kita mono)            person who wore/has worn
+人物(jinbutsu)               person
+城(shiro)                    castle
+城(jou)                      castle; fortress
+要求(youkyuu)                request; demand; requirement
+変人(henjin)                 weirdo
+読む(yomu)                   to read
+読ませる(yomaseru)           to let someone read; to have someone read
+秘宝(hihou)                  artifact
+勝負(shoubu)                 competition; duel; contest
+思い出す(omoidasu)           to remember; to recall
+思い出(omoide)               memories
+自ら(mizukara)               oneself; personally; in person
+了解(ryoukai)                okay; roger
+最大(saidai)                 biggest; best
+最大限(saidaigen)            maximum
+忠告(chuukoku)               advice
+到着(touchaku)               arrival
+選択(sentaku)                choice
+選択肢(sentakushi)           choices; alternatives; options
+腕(ude)                      arm; ability; skill; physical strength
+腕試し(udedameshi)           test one's ability
+腕前(udemae)                 ability; skill
+博物館(hakubutsukan)         museum
+整理(seiri)                  sort; organize
+整理する(seiri suru)         to sort; to organize
+整理し(seiri shi)            sorting; organizing
+冒涜(boutoku)                blasphemy
+冒涜者(boutokusha)           blasphemer
+冒涜的(boutokuteki)          blasphemous; profane
+全力(zenryoku)               all one's power (strength, energy, efforts)
+軽い(karui)                  light (not heavy)
+軽く(karuku)                 lightly (not heavily); light drink; casual drink
+選ぶ(erabu)                  to choose; to select
+選び(erabi)                  choosing; selecting
+森(mori)                     forest
+よっぽど(yoppodo)            very; greatly; much
+ほうがよっぽど(hou ga yoppodo)  is much more; is far more
+さっさと(sassato)            quickly; immediately
+最強(saikyou)                strongest
+支配(shihai)                 control; rule; domination
+支配者(shihaisha)            leaders; rulers; government
+狩人(kariudo)                hunter
+しくじる(shikujiru)          to fail; to mess up; to be dismissed; to be fired
+酒場(sakaba)                 tavern; bar
+見捨てる(misuteru)           to abandon; to fail; to desert
+祖先(sosen)                  ancestor
+侮辱(bujoku)                 insult; affront; contempt
+侮辱的(bujokuteki)           insulting; offensive
+なんなりと(nannarito)        anything; whatever; whatever one likes
+まず(mazu)                   first (of all); firstly; to begin with
+援軍(engun)                  reinforcements
+熱(netsu)                    heat; fever
+笑顔(egao)                   smile
+笑顔になる(egao ni naru)     to smile
+道化(douke)                  clown; jester; clowning
+道化師(doukeshi)             clown
+檻(ori)                      cage; jail cell
+練習(renshuu)                practice
+最善(saizen)                 the very best; utmost
+住む(sumu)                   to live (humans); to reside; to inhabit
+何をしたというのだ(nani o shita to iu no da)  what is it that you say was done; what is it that was done
+夜(yoru)                     evening; night
+恵み(megumi)                 blessing; grace
+恵む(megumu)                 to bless; to give money
+恵まれる(megumareru)         to be blessed with
+お恵みを(o megumi o)         a blessing please; a gift/alms please; some money please
+一枚(ichi mai)               one (thin, flat object); one sheet
+月(tsuki)                    moon
+監視(kanshi)                 monitoring; watching; lookout
+監視塔(kanshitou)            watchtower
+監視する(kanshi suru)        to watch over; to monitor
+親愛なる(shinainaru)         dear
+興奮(koufun)                 excitement; stimulation
+悪気(warugi)                 ill will; malice; evil intent
+誤解(gokai)                  misunderstanding
+明らか(akiraka)              clear; obvious; evident
+賢い(kashikoi)               wise; clever; smart
+我こそは(ware koso wa)       I; it is I; I am the one
+体調(taichou)                physical condition
+宮殿(kyuuden)                palace
+ないといけない(naito ikenai) must; have to; if not then bad (can't go)
+今夜(konya)                  tonight; this evening
+指示(shiji)                  instructions; directions; indication
+これまで通り(kore made doori)  as always; as usual; as before
+支払額(shiharai gaku)        amount of payment
+額(gaku)                     amount (of money); sum; (picture) frame
+額(hitai)                    forehead; brow
+格好(kakkou)                 appearance; shape; figure
+格好をさせられてる(kakkou o saserareteru)  to be made to look a certain way; to be made to wear (some outfit)
+夕食(yuushoku)               dinner
+夕食後(yuushoku go)          after dinner
+荷物(nimotsu)                luggage; baggage; package; payload
+忠実(chuujitsu)              faithful; devoted; loyal
+交渉(koushou)                negotiations
+伝える(tsutaeru)             to convey; to report; to transmit; to communicate; to tell; to teach
+くらえ(kurae)                eat this; take that
+くそくらえ(kusokurae)        eat shit
+追放(tsuihou)                banishment; exile
+もっとも(mottomo)            but then; although
+もっとも(mottomo)            reasonable; just; most; very
+最も(mottomo)                reasonable; just; most; very
+ごもっとも(gomottomo)        you are quite right; reasonable; just (polite language)
+いずれ(izure)                anyway; sooner or later; eventually
+いずれの(izureno)            any
+いずれにしろ(izurenishiro)   anyway; in any case; either way
+奇妙(kimyou)                 strange; odd
+しっかり(shikkari)           properly; firmly; rigorously
+後ろ(ushiro)                 back; behind; near
+警備(keibi)                  security; guard
+燃やす(moyasu)               to burn
+燃える(moyeru)               to burn
+反対(hantai)                 be against; opposition; resistance
+ですら(desura)               even; at least
+とんでもない(tondemonai)     absurd; terrible; messed up; no way!; don't mention it
+気にしないで(ki ni shinaide)  don't worry about it; forget about it; never mind
+気にするな(ki ni suru na)    never mind; don't worry about it
+気にする(ki ni suru)         to care about; to worry
+お気になさる(o ki ni nasaru)  to care about; to worry
+小娘(komusume)               young girl; lass; adolescent female
+警戒する(keikai suru)        to be on guard; to watch carefully
+警戒(keikai)                 vigilance; caution; alertness; being careful
+試す(tamesu)                 to try (out); to test
+試し(tameshi)                instance; experience; example; test
+口(kuchi)                    mouth
+口を利く(kuchi o kiku)       to speak; to talk; to mediate; to act as a go-between; to put in a good word (for someone)
+口の利き方(kuchi no kiki kata)  the way one talks; one's way of speaking
+ちょいと(choi to)            a little
+ちょいとした(choi to shita)  a little; small; modest; not much of a
+美しい(utsukushii)           beautiful
+緩める(yurumeru)             to loosen; to slacken; to relax
+気を緩める(ki o yurumeru)    to relax one's efforts; to let up; to let one's guard down
+手を緩める(te o yurumeru)    to ease off; to relent; to let up
+通常(tsuujou)                usually
+待機(taiki)                  standing by; awaiting an opportunity
+大仕事(ooshigoto)            great task; big job
+大人(otona)                  adult
+度胸(dokyou)                 courage; nerve; guts
+度胸がつく(dokyou ga tsuku)  to gain (the) courage
+果たす(hatasu)               to accomplish; to achieve
+出会う(deau)                 to meet (by chance); to come across
+出会い(deai)                 encounter; meeting; rendezvous
+突き立てる(tsukitateru)      to stab (into); to thrust (violently)
+意志(ishi)                   will; intention; determination
+意思(ishi)                   will; intention; determination
+選択の余地(sentaku no yochi) no choice
+余地(yochi)                  place; room; margin; scope
+もはや(mohaya)               already; now; no longer
+ならば(naraba)               if; if that's how it is then
+栄誉(eiyo)                   honor
+怠る(okotaru)                to neglect; to fail to do
+称える(tataeru)              to praise; to celebrate; to hail
+讃える(tataeru)              to praise; to celebrate; to hail
+服装(fukusou)                clothes
+輝かしい(kagayakashii)       brilliant; glorious; bright
+輝く(kagayaku)               to shine
+輝き(kagayaki)               brightness; brilliance
+日(hi)                       day; sun
+日(bi)                       day; sun
+謎(nazo)                     mystery; enigma; puzzle
+謎めく(nazomeku)             to be enigmatic; to be puzzling; to be wrapped in mystery
+死(shi)                      death
+死にかける(shi ni kakeru)    to be close to death; to be dying
+資産(shisan)                 assets; property; fortune
+黙る(damaru)                 to be silent; to say nothing
+お黙り(odamari)              silence
+罰(batsu)                    punishment; penalty
+音楽(ongaku)                 music
+状態(joutai)                 condition; state
+もし(moshi)                  if; in case; adds extra uncertainty to the if statement
+起きる(okiru)                to get up; to wake up; to happen; to occur
+変わる(kawaru)               to change; to be different/unusual
+変わってる(kawatteru)        to be unusual
+変わった(kawatta)            unusual
+変わらん(kawaran)            doesn't change; not different
+変わりなく(kawarinaku)       without change; consistently
+気(ki)                       mind; spirit; mood; to want to
+する気(suru ki)              to want to do; to intend to do; to plan to do
+姿(sugata)                   appearance; dress; figure; form; condition; state
+宝石(houseki)                jewelry; gem
+演奏(ensou)                  musical performance
+材料(zairyou)                materials; ingredients
+成果(seika)                  results; good result; fruits of one's labor
+ぐずぐず(guzuguzu)           slowly; tardily; hesitantly
+飲んだくれ(nondakure)        drunkard
+飲んだくれる(nondakureru)    to get dead drunk; to get blind drunk
+出来損ない(dekisokonai)      failure
+今のところ(imanotokoro)      at present; currently; so far; for now
+今の所(imanotokoro)          at present; currently; so far; for now
+女神(megami)                 goddess; female deity
+物騒(bussou)                 dangerous; disturbed; insecure
+金属(kinzoku)                metal
+仕掛け(shikake)              device; mechanism; trick; trap; begin
+仕掛ける(shikakeru)          to start; to challenge; to set (traps)
+仕掛けをする(shikake o suru)  to set a trap
+女主人(onna shujin)          female owner; proprietress; landlady; mistress (of the house)
+種族(shuzoku)                race; species; tribe
+一族(ichizoku)               family; relatives; dependents
+言ったろ(ittaro)             already told you, didn't I?
+証明(shoumei)                prove; demonstration; certification
+おうとする(ou to suru)       to try
+おうとしない(ou to shinai)   to not try; to refuse to
+しようとする(shiyou to suru)  to try to do
+戦おうとする(tatakaou to suru)  to try to fight
+やろうとする(yarou to suru)  to try to do; to try to give
+殺そうとする(korosou to suru)  to try to kill
+与えようとする(ataeyou to suru)  to try to give
+盗もうとする(nusumou to suru)  to try to steal
+砦(toride)                   fort; fortress; stronghold; fortification
+古(inishie)                  antiquity; ancient times
+褒美(houbi)                  reward; prize
+雪(yuki)                     snow
+尽くす(tsukusu)              to use up; to devote oneself (to)
+見返り(mikaeri)              reward
+眺め(nagame)                 scene; view; prospect; outlook
+無視(mushi)                  ignore
+奥さん(okusan)               wife
+樹液(jueki)                  sap
+散歩(sanpo)                  walk; stroll
+かわいそう(kawaisou)         poor; pitiable; pathetic
+可哀想(kawaisou)             poor; pitiable; pathetic
+変態(hentai)                 pervert
+新しい(atarashii)            new
+本(hon)                      book; true
+本(bon)                      book; true
+ほん(hon)                    book; true
+二本(ni hon)                 two (long cylindrical things)
+店(mise)                     store; shop
+待ち受ける(machi ukeru)      to await; to wait for; to expect
+イカれる(ikareru)            to be crazy; to break down; to be mad(ness)
+クソッタレ(kusottare)        shithead; bastard
+配達人(haitatsunin)          delivery man
+配達(haitatsu)               delivery
+指示通り(shijidoori)         as instructed; according to the instructions
+取っておけ(totte oke)        keep it
+ご苦労(gokurou)              trouble (I have put you through); (your) hard work; thank you (for your hard work)
+苦労(kurou)                  trouble; hardship
+持って行く(motteiku)         to take (something); to bring with one
+持っていく(motteiku)         to take (something); to bring with one
+持って来る(mottekuru)        to bring (something); to get
+持ってくる(mottekuru)        to bring (something); to get
+孤児院(kojiin)               orphanage
+孤児(koji)                   orphan
+ガマ(gama)                   toad
+役目(yakume)                 duty; task; role
+正体(shoutai)                true character; true form; true colors; identity
+忍耐力(nintai ryoku)         patience; perseverance
+忍耐(nintai)                 endurance; perseverance; patience
+髭(hige)                     moustache; beard; whiskers
+安心(anshin)                 relief; peace of mind; safety
+沈む(shizumu)                to sink
+気づく(kizuku)               to notice
+気付く(kizuku)               to notice
+おかげ(okage)                thanks to
+おかげで(okagede)            thanks to
+許可(kyoka)                  permission
+明るい(akarui)               light; bright
+不安(fuan)                   anxiety; insecurity
+結局(kekkyoku)               after all; in the end; ultimately
+案内(annai)                  guidance; leading (the way)
+まとめて(matomete)           in one go; all at once; altogether
+まとめる(matomeru)           to collect; to put together; to establish; to decide
+ご機嫌(gokigen)              mood; humor; safety; health
+機嫌(kigen)                  mood; humor; safety; health
+機嫌を取る(kigen o toru)     to put in a good mood; to butter up; to fawn over; to humor someone
+ごきげんよう(gokigen you)    nice to see you; farewell
+取れる(toreru)               to come off; to go away; to be harvested
+取れたて(toretate)           just-harvested; freshly picked; freshly caught (fish)
+土地(tochi)                  plot of land; region
+土地の(tochi no)             local; native; of the land
+しもべ(shimobe)              servant
+知識(chishiki)               knowledge
+知(chi)                      wisdom
+智(chi)                      wisdom
+じっと(jitto)                motionlessly
+お話しになる(o hanashi ni naru)  to speak (polite language)
+義務(gimu)                   duty; obligation; responsibility
+地位(chii)                   (social) position; status
+お客(okyaku)                 guest; visitor; customer
+お客様(okyakusama)           guest; visitor; customer
+客人(kyakujin)               visitor
+役割(yakuwari)               role; part; duties
+疲労(hirou)                  tired
+何もかも(nanimokamo)         anything and everything; just about everything
+脅迫(kyouhaku)               threat; blackmail
+まあまあ(maamaa)             so-so; passable; now now; there there; dear me!
+醜い(minikui)                ugly
+醜さ(minikusa)               ugliness
+半分(hanbun)                 half
+物語(monogatari)             story
+として(toshite)              as (i.e. in the role of); for; even if
+誓約(seiyaku)                oath; vow; pledge
+向こう(mukou)                opposite side; other side; the opposition; the people over there; they/them
+向こうで(mukou de)           there; on the other side
+の向こう(no mukou)           on the other side of; beyond
+向こう側(mukougawa)          other side
+向こうで会いましょう(mukou de aimashou)  let's meet there; I will see you there
+恥じる(hajiru)               to feel ashamed
+恥(haji)                     disgrace; shame; embarrassment
+向ける(mukeru)               to turn (towards); to face; to point; to head towards
+向け(muke)                   intended for ...; aimed at ...
+人様(hitosama)               other people; others
+いずれにせよ(izureniseyo)    anyway; in any case; regardless
+企む(takuramu)               to scheme; to plan
+冷める(sameru)               to cool down; to get cold
+とうとう(toutou)             finally; and ultimately...
+歩む(ayumu)                  to walk
+歩み(ayumi)                  walking
+最終(saishuu)                last; final
+最終的(saishuuteki)          finally; eventually; ultimately
+量(ryou)                     amount; quantity
+没収(bosshuu)                confiscation
+関する(kansuru)              to concern
+代償(daishou)                compensation; cost; price
+言い出す(iidasu)             to begin to say; to start talking; to bring up; to suggest (doing)
+滑る(suberu)                 to slide; to slip
+滑り(suberi)                 sliding; slipping
+滑りやすい(suberiyasui)      slippery; greasy; slimy
+口が滑る(kuchi ga suberu)    to make a slip of the tongue
+足を滑らせる(ashi o suberaseru)  to slip; to lose one's footing
+口を出す(kuchi o dasu)       to speak up; give your opinion
+震える(furueru)              to shiver; to shake
+震え(furue)                  shivering; trembling
+震えがくる(furue ga kuru)    to be about to shiver; to start to tremble
+震えが出てる(furue ga deteru)  to shiver; to tremble
+震えだす(furuedasu)          to begin to tremble
+寒い(samui)                  cold (air)
+寒さ(samusa)                 coldness (of the air)
+口答え(kuchigotae)           back talk; retort
+衛兵隊(eiheitai)             guard
+単なる(tannaru)              mere; simple
+破滅(hametsu)                ruin; destruction; fall
+正当(seitou)                 just; justifiable; right
+正統(seitou)                 legitimate (original, orthodox)
+掘る(horu)                   to dig
+掘り出す(horidasu)           to dig out
+何を掘り出そうっていうんだ(nani o horidasou tte iu nda)  what are you saying you're going to dig up?
+たまらん(tamaran)            unbearable
+くてたまらん(kute tamaran)   unbearable
+たくてたまらない(takute tamaranai)  can't wait to; cannot get enough of
+やられる(yarareru)           to be done; to be taken; to be hurt; to be defeated
+兵(hei)                      common soldier
+代わりに(kawarini)           instead of; in place of; in exchange for
+代わり(kawari)               substitute
+代わる(kawaru)               to substitute
+完成(kansei)                 finished; completed
+口にする(kuchi ni suru)      to taste; to eat; to speak; to say
+着く(tsuku)                  to arrive at; to reach
+落ち着く(ochitsuku)          to calm down; to compose oneself
+
+予定通り(yoteidoori)         as planned; according to plan
+予定(yotei)                  plan; schedule; program
+声をかける(koe o kakeru)     to start talking to; to greet; to invite
+声かける(koe kakeru)         to start talking to; to greet; to invite
+異国(ikoku)                  foreign country
+代金(daikin)                 payment; price; cost; bill; fee
+そら(sora)                   look!; there!; here!
+乱暴(ranbou)                 assault; violence
+儀(gi)                       ceremony (see 儀式 gishiki ritual)
+騒ぐ(sawagu)                 to make noise; to make racket
+騒ぎ(sawagi)                 uproar; disturbance
+血が騒ぐ(chi ga sawagu)      to get excited; to get the itch to do; blood is restless
+最前線(saizensen)            front line; forefront
+前線(zensen)                 front; front line
+害(gai)                      harm; damage
+全体(zentai)                 whole; entirety
+集め(atsume)                 collecting; assembling
+集める(atsumeru)             to collect; to assemble; to gather
+集った(tsudotta)             gathered
+加える(kuwaeru)              to add; to increase; to include; to inflict
+加わる(kuwawaru)             to join; to be added
+不快(fukai)                  unpleasant; uncomfortable; distasteful; offensive
+脅す(odosu)                  to threaten; to menace
+眠り(nemuri)                 sleep; sleeping
+眠る(nemuru)                 to sleep
+眠れる(nemureru)             to be able to sleep
+時々(tokidoki)               sometimes
+墓穴(boketsu)                grave
+お風呂(ofuro)                bath
+風呂(furo)                   bath; bathing; bathtub; bathroom
+お風呂に入る(ofuro ni hairu)  to take a bath
+ちょっとした(chottoshita)    slight; minor; trivial
+借金(shakkin)                debt
+提供(teikyou)                offer; providing; making available
+提供する(teikyou suru)       to offer; to provide; to make available
+提供者(teikyousha)           donor; contributor; provider
+えこひいき(ekohiiki)         favoritism; bias
+辛い(tsurai)                 painful; bitter; heart-breaking
+つらい(tsurai)               painful; bitter; heart-breaking
+辛い目に遭う(tsurai me ni au) to have a hard time
+辛い目にあう(tsurai me ni au) to have a hard time
+辛く当たる(tsuraku ataru)    to treat badly
+木(ki)                       tree
+岩(iwa)                      rock
+譲る(yuzuru)                 to hand over; to give up; to concede
+幸せ(shiawase)               happiness; good fortune; luck
+握る(nigiru)                 to grasp; to hold; to seize
+親切心(shinsetsushin)        kindness
+精一杯(sei ippai)            the best one can do; one's best effort
+着替える(kigaeru)            to change (one's clothes)
+替える(kaeru)                to change; to replace; to exchange; to substitute
+川(kawa)                     river
+撃つ(utsu)                   to shoot; to fire
+うつ(utsu)                   to shoot; to fire
+打つ(utsu)                   to hit; to strike; to move; to do
+手の打ちようがない(te no uchi you ga nai) there is nothing that can be done
+現実(genjitsu)               reality
+霧(kiri)                     fog; mist
+刀(katana)                   sword (esp. Japanese single-edged)
+かしこまりました(kashikomarimashita)     certainly; of course
+お手並み拝見(otenamihaiken)  let's see what you've got
+ぜひ(zehi)                   certainly
+是非(zehi)                   certainly
+昨日(kinou)                  yesterday
+気配(kehai)                  presence
+たらよかったのに(tara yokatta noni)  it would have been nice if; I wish
+たった今(tattaima)           just now
+一人前(ichininmae)           one portion; grown-up; fully fledged; qualified
+やがる(yagaru)               to have the nerve to (not polite)
+てやがる(te yagaru)          when the speaker is irritated or hates someone else's action (not polite)
+魚(sakana)                   fish
+ほとんど(hotondo)            almost; nearly; mostly
+宴会(enkai)                  party; banquet
+少なくとも(tsukunakutomo)    at least
+庭(niwa)                     garden
+中庭(nakaniwa)               courtyard
+悲しい(kanashii)             sad
+悲しみ(kanashimi)            sadness; sorrow; grief
+悲しむ(kanashimu)            to be sad; to mourn for; to regret
+あいにく(ainiku)             unfortunately
+地面(jimen)                  ground; earth's surface
+心当たり(kokoro atari)       having in mind; idea
+あふれる(afureru)            to overflow
+あふれ出る(afurederu)        to overflow from something full
+権力(kenryoku)               power
+時にする事(toki ni suru koto)  thing one does when; what someone does when
+動く(ugoku)                  to move
+動かす(ugokasu)              to move; to change; to inspire; to operate; to mobilize (troops); to manage (funds)
+継ぐ(tsugu)                  to succeed a person
+引き継ぐ(hikitsugu)          to succeed a person
+ためになる(tame ni naru)     to be of benefit; to be beneficial; to be useful; to do one good; to be good for one
+戦場(senjou)                 battlefield
+
+物語の間(monogatari no ma)   hall of stories
+祖父(sofu)                   grandfather
+曾祖父(sousofu)              great-grandfather
+遠吠え(toboe)                howling; criticizing someone behind their back
+馬屋(umaya)                  stables
+辺り(atari)                  around here
+あたり(atari)                around here
+見かけない(mikakenai)        not seen before
+見かける(mikakeru)           to (happen to) see; to notice; to catch sigh of
+ここら(kokora)               around here; (around) this point; about now
+
+
+
+地底(chitei)                 depths of the earth
+
+
+走る(hashiru)                to run
+回る(mawaru)                 to rotate; to revolve; to function well
+廻る(mawaru)                 to rotate; to revolve; to function well
+走り回る(hashirimawaru)      to run around
+歩く(aruku)                  to walk
+歩き回る(arukimawaru)        to walk around
+歩きまわる(arukimawaru)      to walk around
+動き回る(ugokimawaru)        to move around
+
+
+
+見抜く(minuku)               to find out; to see through
+おいで(oide)                 come
+進歩(shinpo)                 progress; development
+海(umi)                      sea
+海風(umikaze)                sea breeze
+あんな恰好(anna kakkou)      looking/dressed like that
+
+揃える(soroeru)              to collect; to complete a collection
+揃う(sorou)                  to be complete; to be satisfied; to be collected
+そろう(sorou)                to be complete; to be satisfied; to be collected
+当てる(ateru)                to guess; to hit; aim; something that can be relied upon
+迷い(mayoi)                  lost; hesitation
+迷う(mayou)                  to lose one's way; to get lost; to hesitate
+迷子(maigo)                  lost child/person
+拝見する(haiken suru)        to see; to look at
+拝見(haiken)                 seeing; looking at
+
+味わう(ajiwau)               to taste
+味わわせる(ajiwawaseru)      to let someone taste; to make someone taste
+味わわせよ(ajiwawaseyo)      let (someone) have a taste; make (someone) have a taste
+味(aji)                      taste; flavor
+番人(bannin)                 guardian; keeper; watcher
+
+噛み付く(kamitsuku)          to bite (at); to snap at
+かみつく(kamitsuku)          to bite (at); to snap at
+
+影(kage)                     shadow
+陰(kage)                     shadow
+取る(toru)                   to take
+とる(toru)                   to take; to act
+とらせる(toraseru)           to let someone take; to give someone
+取り(tori)                   taking; collecting
+取ってくる(tottekuru)        to fetch; to go and get
+なんてない(nantenai)         nothing
+よりなんてない(yori nantenai)nothing better than this
+晩餐会(bansankai)            dinner party
+執行(shikkou)                execution; carrying out
+執行者(shikkou sha)          executor; enforcer; person who carries out
+執行人(shikkou nin)          executor; person in charge of implementation
+晩餐(bansan)                 dinner
+墓地(bochi)                  graveyard
+大量(tai ryou)               great amount
+善良(zenryou)                good (person)
+
+
+
+
+及ぶ(oyobu)                  to cause; to befall; to reach; to amount to
+およぶ(oyobu)                to cause; to befall; to reach; to amount to
+及ぼす(oyobosu)              to influence; to cause; to do (harm)
+西(nishi)                    west
+
+さらば(saraba)               farewell; goodbye
+
+権力欲(kenryoku yoku)        lust for power
+欲(yoku)                     greed; desire; lust; wants
+欲をかく(yoku o kaku)        to be greedy; to covet
+欲を張る(yoku o haru)        to be greedy; to lust for
+
+広める(hiromeru)             to spread; to popularize
+広まる(hiromaru)             to spread; to be propagated
+同然(douzen)                 just like; almost the same
+すでに(sudeni)               already
+既に(sudeni)                 already
+2世(nisei)                   second; second-generation Japanese; person of Japanese parentage with non-Japanese citizenship
+邪魔にならないか(jama ni naranai ka)  whether or not [I] won't become a hindrance
+何年(nannen)                 (how) many years; what year
+何年か(nannenka)             some years
+年(nen)                      year
+1年(ichi nen)                one year
+一年(ichi nen)               one year
+紙(kami)                     paper
+済む(sumu)                   to finish; to end; to be completed
+済み(sumi)                   completed; finished
+済み(zumi)                   completed; finished
+済まない(sumanai)            sorry; not finished; not settled; inexcusable
+すみません(sumimasen)        excuse me; I'm sorry; not finished
+済ません(sumimasen)          excuse me; I'm sorry; not finished
+せず(sezu)                   without
+注意深(chuuibukaku)          carefully
+あっという間(attoiuma)       in the blink of an eye; in an instant
+流れる(nagareru)             to stream; to flow
+流れ(nagare)                 stream; current; flow (of a fluid or gas)
+流れ込む(nagarekomu)         to flow into; to stream into
+流す(nagasu)                 to drain; to pour
+石(ishi)                     stone
+少なければ少ないほど(sukunakereba sukunai hodo)  the fewer ...; the less, the better
+晴れ(hare)                   sunny; clear; refreshed; happy; cleared of suspicion
+晴れる(hareru)               to be sunny; to clear up; to be cleared (of a suspicion)
+意図的(itoteki)              intentional; on purpose
+事もある(koto mo aru)        sometimes
+そういうこともある(sou iu koto mo aru)  that's how it is sometimes; it happens; that's life
+崩れる(kuzureru)             to collapse; to crumble
+崩す(kuzusu)                 to destroy; to disturb; to relax
+ようにする(younisuru)        to try to; to see to it that; to make an effort to
+ようにしても(younishitemo)   even if one tries to
+もしかすると(moshikasuruto)  maybe; perhaps; possibly; by some chance
+失う(ushinau)                to lose
+失い(ushinai)                lost
+
+終点(shuuten)                terminus; last stop (e.g. train)
+怪しい(ayashii)              suspicious
+やみくも(yamikumo)           random; blind; reckless
+遠出(toude)                  trip; excursion
+遠出する(toude suru)         to go on a trip
+事故(jiko)                   accident; incident; trouble
+と言われている(to iwa rete iru) it is said that
+読み取る(yomitoru)           to read and understand; to take in
+売る(uru)                    to sell; to pick (a fight)
+売れる(ureru)                to sell (well)
+売り物(urimono)              thing for sale
+売り歩く(uri aruku)          to peddle (goods); to hawk
+売りつける(uritsukeru)       to force a sale
+売り払う(uriharau)           to sell off
+矢(ya)                       arrow
+生える(haeru)                to grow; to sprout
+手足(te ashi)                limbs; hands and feet
+
+
+
+歴史(rekishi)                history
+歴史的(rekishiteki)          historical; traditional
+捕まる(tsukamaru)            to be caught; to be arrested
+捕まえる(tsukamaeru)         to catch; to capture; to arrest; to grab
+捕まえん(tsukamaen)          to not catch; won't capture
+そいつ(soitsu)               that person; he; she; that
+捕る(toru)                   to catch (an animal)
+捕らえる(toraeru)            to catch; to capture; to grasp (meaning)
+サケ(sake)                   salmon
+勧め(susume)                 recommendation
+勧めする(susume suru)        to recommend
+薦める(susumeru)             to recommend; to encourage; to urge
+勧める(susumeru)             to recommend; to encourage; to urge
+よさそう(yosasou)            seems good; looking good; sounding good
+良さそう(yosasou)            seems good; looking good; sounding good
+たんと(tanto)                many; much; plenty
+産地直送(sanchi chokusou)    direct from the source
+窓(mado)                     window
+釣る(tsuru)                  to fish; to catch
+釣り(tsuri)                  fishing; clickbaiting; trolling; bait
+釣りにでも(tsuri ni demo)    fishing or something; for the fishing or something; for the fishing I guess
+スリ(suri)                   pickpocket
+酸っぱい(suppai)             sour
+かっ切る(kakkiru)            to cut; to slit; to slash
+水(mizu)                     water
+といいのに(to ii noni)       I wish; but (would be) good if
+ばいいのに(ba ii noni)       I wish; but (would be) good if
+たらいいのに(tara ii noni)   I wish; but (would be) good if
+ばいいんだが(ba ii n da ga)  I wish; but would be good if
+ばよいが(ba yoi ga)          I wish; but (would be) good if
+起こらねばよいが(okoraneba yoi ga)  I hope it doesn't happen
+ばいいけど(ba ii kedo)       I wish; but (would be) good if
+ばいい(ba ii)                I wish; but (would be) good if
+どうすればいい(dou sureba ii)  what should one do
+人前(hitomae)                presence of other people; in public; in front of others
+逃れる(nogareru)             to evade; to escape
+逃れ(nogare)                 evasion; escape
+何人か(nanninka)             some people
+逝く(iku)                    to die; to pass away
+限りで(kagiri de)            as far as; to the extent
+限り(kagiri)                 degree; extent; the end; unless
+でない限り(denai kagiri)     unless (someone) is; unless (someone) does
+知ってる限り(shitteru kagiri)  as far as I know
+予言(yogen)                  prediction; prophecy
+予言者(yogensha)             prophet
+やり方(yarikata)             way (of doing); manner; method
+知るか(shiru ka)             who knows; how should I know?; I don't care
+言う人(iu hito)              people who say
+数え切れない(kazoekirenai)   countless
+文句(monku)                  complaint; objection
+野営地(ya ei chi)            campsite
+野営(ya ei)                  camp
+見えてくる(miete kuru)       to come into view; to become visible
+降りる(oriru)                to descend; to go down; to come down
+下りる(oriru)                to descend; to go down; to come down
+妙(myou)                     strange
+妙な姿(myouna sugata)        strange appearance
+
+無関係(mukankei)             unrelated; don't care
+ふさわしい(fusawashii)       suitable; appropriate
+噂話(uwasabanashi)           gossip
+遺物(ibutsu)                 relic; remains
+知る者(shirumono)            person who knows
+返す(kaesu)                  to return (something)
+帰す(kaesu)                  to send (someone) back; to send (someone) home
+下(shita)                    below; down; under; younger
+下(moto)                     under (guidance, supervision, rules)
+下の方(shita no hou)         towards the bottom; near the bottom
+上の方(ue no hou)            towards the top; near the top
+一番下(ichiban shita)        the most bottom (the youngest)
+銀(gin)                      silver
+会(kai)                      meeting; society; club
+
+どっちにしても(dotchinishitemo)  either way
+雇おう(yatou)                to employ; to hire
+雇う(yatou)                  to employ; to hire; to take on
+雇いたい(yatoitai)           want to employ; want to hire
+真似(mane)                   behavior; action; imitating
+マネ(mane)                   behavior; action; imitating
+ようなマネをする(youna mane o suru)  to do something such as
+中身(nakami)                 contents; interior; filling
+どうしたら(doushitara)       how can (one) do something
+かって事(ka tte koto)        the question of; the matter of; the question ...
+かという事(ka to iu koto)    the question of; the matter of; the question ...
+側(soba)                     side (of something)
+側(gawa)                     side (of something)
+そば(soba)                   side (of something)
+お側(osoba)                  near; close; beside; proximity
+おそば(osoba)                near; close; beside; proximity
+微妙(bimyou)                 subtle; difficult; unclear; complex; not bad but also not good
+当てになる(ate ni naru)      to be dependable; to be reliable; to be trustworthy; to be sure
+当てにできる(ate ni dekiru)  to be dependable; to be reliable
+客(kyaku)                    guest; visitor; customer
+招待客(shoutaikyaku)         invitee
+グズ(guzu)                   lazy; indecisive; procrastinator; complaining
+万一(man ichi)               in the unlikely event; just in case; 10000 to 1
+万一に備える(man ichi ni sonaeru)  to prepare for the worst
+
+気に食わない(ki ni kuwanai)  can't stand; displeased with
+
+椅子(isu)                    chair
+ちょうど(choudo)             exactly; just; right; fortunately
+
+
+
+隣(tonari)                   next (to); adjacent; house next door; neighboring house
+
+
+深い(fukai)                  deep; dense; thick
+深く(fukaku)                 deeply
+今週(konshuu)                this week
+休憩(kyuukei)                break; rest
+役(yaku)                     role; assignment; function
+西側(nishigawa)              west bank; west side
+刑(kei)                      penalty; sentence; punishment
+切らす(kirasu)               to run out
+最高級(sai koukyuu)          highest grade; top quality
+狩る(karu)                   to hunt
+
+迷信深い(meishinbukai)       superstitious
+迷信(meishin)                superstition
+出血(shukketsu)              bleeding; hemorrhage
+外見(gaiken)                 outward appearance; looks
+空家(akiya)                  vacant house; unoccupied house
+死刑(shikei)                 death penalty
+処刑台(shikeidai)            execution platform; gallows; scaffolding; block
+宝飾品(houshokuhin)          jewelry
+値段(nedan)                  price; cost
+値(ne)                       price; cost
+付く(tsuku)                  to be attached; to be given (a name, price)
+つく(tsuku)                  to be attached; to be given (a name, price)
+付ける(tsukeru)              to attach; to join; to add; to wear; to leave (a mark)
+つける(tsukeru)              to attach; to join; to add; to wear; to leave (a mark)
+着ける(tsukeru)              to wear
+話をつける(hanashi o tsukeru)  to negotiate; to settle a matter; to arrange
+話をつけてきて(hanashi o tsukete kite)  settle things and come back
+息(iki)                      breath
+息の根(iki no ne)            life (root of your breathing)
+切れる(kireru)               to break; to be injured; to stop working; to run out; to cut well
+時間切れ(jikangire)          being out of time
+切れ(gire)                   running out of ...
+息つく(iki tsuku)            to take a breath; to catch one's breath
+息つける(iki tsukeru)        to be able to take a breath; to be able to catch one's breath
+一息つける(hito iki tsukeru) to be able to take a breath; to be able to catch one's breath
+
+3(san)                       three
+番目(banme)                  the nth
+下ろす(orosu)                to take down; to bring down
+間(aida)                     period of time; space; interval; in between
+間(kan)                      period of time; interval; in between
+間(ma)                       time; pause; space; room
+かかる(kakaru)               to take (a resource, e.g. time or money); to engage in; to be caught in
+かかる(kakaru)               after a verb: is beginning to; is about to; has partially
+かける(kakeru)               after a verb: is beginning to; is about to; has partially
+掛かる(kakaru)               to take (a resource, e.g. time or money); to engage in; to be caught in
+取りかかる(torikakaru)       to begin (doing); to start
+今晩(konban)                 tonight; this evening
+実直(jitchoku)               honest; steady
+
+いらっしゃいませ(irasshaimase) welcome (used in shops, restaurants)
+高級(koukyuu)                high-class; high-grade
+いらっしゃる(irassharu)      to come; to go; to be (somewhere)
+いらっしゃい(irasshai)       please come; please go; please stay; welcome (used in shops, restaurants)
+いらして(irashite)           coming; going; being (somewhere)
+ていらっしゃい(te irasshai)  please do
+ていらっしゃる(te irassharu)  respectful version of "te iru": makes a verb describe the state of someone or something
+でいらっしゃる(de irassharu)  respectful version of "de iru": makes a verb describe the state of someone or something
+てらっしゃる(te rassharu)    respectful version of "te iru": makes a verb describe the state of someone or something
+いってらっしゃい(itterasshai)  have a good day; take care; have fun (often a response to ittekuru/ittekimasu)
+装備(soubi)                  equipment
+君のためを思って(kimi no tame o motte)  thinking of what's best for you; with your interests in mind
+事態(jitai)                  situation; (present) state of affairs
+参加(sanka)                  joining; participation
+東帝都社(higashi teitosha)   East Empire Company
+東(higashi)                  east
+見習い(minarai)              apprentice
+立てる(tateru)               to stand up; to dig into; to do something vigorously
+誓いを立てる(chikai o tateru)  to take an oath; to make a vow
+誓約を立てる(seiyaku o tateru)  to take an oath; to make a vow
+鍛錬(tanren)                 toughening; disciplining; training
+授業(jugyou)                 class; lesson
