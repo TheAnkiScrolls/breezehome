@@ -740,7 +740,6 @@
 させたい(sasetai)            want to let someone; want to have someone do
 そのようだ(sono you da)      that seems to be the case
 ようだ(you da)               it seems that; it appears that; is like; is similar to
-
 僕(boku)                     I; me (male term or language)
 いいや(iiya)                 no; nope
 じゃあね(jaane)              see you; bye; ciao (familiar language)
@@ -2681,7 +2680,6 @@
 口にする(kuchi ni suru)      to taste; to eat; to speak; to say
 着く(tsuku)                  to arrive at; to reach
 落ち着く(ochitsuku)          to calm down; to compose oneself
-
 予定通り(yoteidoori)         as planned; according to plan
 予定(yotei)                  plan; schedule; program
 声をかける(koe o kakeru)     to start talking to; to greet; to invite
@@ -2774,7 +2772,6 @@
 引き継ぐ(hikitsugu)          to succeed a person
 ためになる(tame ni naru)     to be of benefit; to be beneficial; to be useful; to do one good; to be good for one
 戦場(senjou)                 battlefield
-
 物語の間(monogatari no ma)   hall of stories
 祖父(sofu)                   grandfather
 曾祖父(sousofu)              great-grandfather
@@ -2785,12 +2782,7 @@
 見かけない(mikakenai)        not seen before
 見かける(mikakeru)           to (happen to) see; to notice; to catch sigh of
 ここら(kokora)               around here; (around) this point; about now
-
-
-
 地底(chitei)                 depths of the earth
-
-
 走る(hashiru)                to run
 回る(mawaru)                 to rotate; to revolve; to function well
 廻る(mawaru)                 to rotate; to revolve; to function well
@@ -2799,16 +2791,12 @@
 歩き回る(arukimawaru)        to walk around
 歩きまわる(arukimawaru)      to walk around
 動き回る(ugokimawaru)        to move around
-
-
-
 見抜く(minuku)               to find out; to see through
 おいで(oide)                 come
 進歩(shinpo)                 progress; development
 海(umi)                      sea
 海風(umikaze)                sea breeze
 あんな恰好(anna kakkou)      looking/dressed like that
-
 揃える(soroeru)              to collect; to complete a collection
 揃う(sorou)                  to be complete; to be satisfied; to be collected
 そろう(sorou)                to be complete; to be satisfied; to be collected
@@ -2818,16 +2806,13 @@
 迷子(maigo)                  lost child/person
 拝見する(haiken suru)        to see; to look at
 拝見(haiken)                 seeing; looking at
-
 味わう(ajiwau)               to taste
 味わわせる(ajiwawaseru)      to let someone taste; to make someone taste
 味わわせよ(ajiwawaseyo)      let (someone) have a taste; make (someone) have a taste
 味(aji)                      taste; flavor
 番人(bannin)                 guardian; keeper; watcher
-
 噛み付く(kamitsuku)          to bite (at); to snap at
 かみつく(kamitsuku)          to bite (at); to snap at
-
 影(kage)                     shadow
 陰(kage)                     shadow
 取る(toru)                   to take
@@ -2845,22 +2830,15 @@
 墓地(bochi)                  graveyard
 大量(tai ryou)               great amount
 善良(zenryou)                good (person)
-
-
-
-
 及ぶ(oyobu)                  to cause; to befall; to reach; to amount to
 およぶ(oyobu)                to cause; to befall; to reach; to amount to
 及ぼす(oyobosu)              to influence; to cause; to do (harm)
 西(nishi)                    west
-
 さらば(saraba)               farewell; goodbye
-
 権力欲(kenryoku yoku)        lust for power
 欲(yoku)                     greed; desire; lust; wants
 欲をかく(yoku o kaku)        to be greedy; to covet
 欲を張る(yoku o haru)        to be greedy; to lust for
-
 広める(hiromeru)             to spread; to popularize
 広まる(hiromaru)             to spread; to be propagated
 同然(douzen)                 just like; almost the same
@@ -2901,7 +2879,6 @@
 もしかすると(moshikasuruto)  maybe; perhaps; possibly; by some chance
 失う(ushinau)                to lose
 失い(ushinai)                lost
-
 終点(shuuten)                terminus; last stop (e.g. train)
 怪しい(ayashii)              suspicious
 やみくも(yamikumo)           random; blind; reckless
@@ -2919,9 +2896,6 @@
 矢(ya)                       arrow
 生える(haeru)                to grow; to sprout
 手足(te ashi)                limbs; hands and feet
-
-
-
 歴史(rekishi)                history
 歴史的(rekishiteki)          historical; traditional
 捕まる(tsukamaru)            to be caught; to be arrested
@@ -2979,7 +2953,6 @@
 下りる(oriru)                to descend; to go down; to come down
 妙(myou)                     strange
 妙な姿(myouna sugata)        strange appearance
-
 無関係(mukankei)             unrelated; don't care
 ふさわしい(fusawashii)       suitable; appropriate
 噂話(uwasabanashi)           gossip
@@ -2994,7 +2967,6 @@
 一番下(ichiban shita)        the most bottom (the youngest)
 銀(gin)                      silver
 会(kai)                      meeting; society; club
-
 どっちにしても(dotchinishitemo)  either way
 雇おう(yatou)                to employ; to hire
 雇う(yatou)                  to employ; to hire; to take on
@@ -3019,17 +2991,10 @@
 グズ(guzu)                   lazy; indecisive; procrastinator; complaining
 万一(man ichi)               in the unlikely event; just in case; 10000 to 1
 万一に備える(man ichi ni sonaeru)  to prepare for the worst
-
 気に食わない(ki ni kuwanai)  can't stand; displeased with
-
 椅子(isu)                    chair
 ちょうど(choudo)             exactly; just; right; fortunately
-
-
-
 隣(tonari)                   next (to); adjacent; house next door; neighboring house
-
-
 深い(fukai)                  deep; dense; thick
 深く(fukaku)                 deeply
 今週(konshuu)                this week
@@ -3040,7 +3005,6 @@
 切らす(kirasu)               to run out
 最高級(sai koukyuu)          highest grade; top quality
 狩る(karu)                   to hunt
-
 迷信深い(meishinbukai)       superstitious
 迷信(meishin)                superstition
 出血(shukketsu)              bleeding; hemorrhage
@@ -3066,7 +3030,6 @@
 息つく(iki tsuku)            to take a breath; to catch one's breath
 息つける(iki tsukeru)        to be able to take a breath; to be able to catch one's breath
 一息つける(hito iki tsukeru) to be able to take a breath; to be able to catch one's breath
-
 3(san)                       three
 番目(banme)                  the nth
 下ろす(orosu)                to take down; to bring down
@@ -3080,7 +3043,6 @@
 取りかかる(torikakaru)       to begin (doing); to start
 今晩(konban)                 tonight; this evening
 実直(jitchoku)               honest; steady
-
 いらっしゃいませ(irasshaimase) welcome (used in shops, restaurants)
 高級(koukyuu)                high-class; high-grade
 いらっしゃる(irassharu)      to come; to go; to be (somewhere)
